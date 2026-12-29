@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useLenis } from 'lenis/react'
 import { Nav } from '@/components/Nav'
 import { Footer } from '@/components/Footer'
+import { rellenar } from '@/content/paquetes'
 import { packageStaticPages } from './manifest'
 import { initPackageStaticPage } from './runtime'
 import './package-static.css'
@@ -16,7 +17,7 @@ const fragmentLoaders = import.meta.glob('./fragments/*.html', {
 
 function loadFragment(slug: string) {
   const loader = fragmentLoaders[`./fragments/${slug}.html`]
-  return loader ? loader() : Promise.resolve(null)
+  return loader ? loader().then(rellenar) : Promise.resolve(null)
 }
 
 const FONT_LINKS = [

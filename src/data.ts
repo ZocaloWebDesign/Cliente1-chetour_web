@@ -1,3 +1,4 @@
+import { bariloche } from '@/content/paquetes'
 import canasvieirasAereo from '@/assets/packages/canasvieiras-aereo.webp'
 import camboriuSkylineHero from '@/assets/destinations/camboriu-skyline.webp'
 import barilocheLago from '@/assets/destinations/bariloche-lago.webp'
@@ -138,11 +139,11 @@ export const packages: TravelPackage[] = [
     name: 'Bariloche Aéreo',
     destination: 'Escapada a la Patagonia desde Córdoba',
     category: 'Nacionales',
-    duration: '6 o 7 días',
-    departure: '6 fechas: feb a jun',
+    duration: bariloche.duracion,
+    departure: bariloche.fechasCorto,
     mode: 'Aéreo desde Córdoba',
     includes: ['Aéreo desde Córdoba', 'Desayuno incluido', 'Asistencia médica'],
-    price: '$620.000',
+    price: bariloche.desdeTexto,
     image: '/paquetes/img/bariloche-1.webp',
     link: '/paquetes/bariloche-aereo',
   },

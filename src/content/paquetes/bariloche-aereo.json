@@ -1,0 +1,13 @@
+{
+  "duracion": "6 o 7 días",
+  "salidasAnunciadas": 6,
+  "salidas": [
+    { "dia": 14, "mes": 2, "precio": 805000 },
+    { "dia": 13, "mes": 3, "precio": 770000 },
+    { "dia": 31, "mes": 3, "precio": 840000 },
+    { "dia": 19, "mes": 4, "precio": 620000 },
+    { "dia": 24, "mes": 5, "precio": 620000 },
+    { "dia": 13, "mes": 6, "precio": 660000 },
+    { "dia": 18, "mes": 6, "precio": 660000 }
+  ]
+}

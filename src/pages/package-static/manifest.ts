@@ -3,6 +3,8 @@
 // necesita para la calculadora de precio, el lightbox y "compartir viaje".
 // Volver a generar con: node scripts/build-static-package-pages.mjs
 
+import { bariloche } from '@/content/paquetes'
+
 export type PackageStaticPhoto = { src: string; caption: string }
 
 export type PackageStaticEntry = {
@@ -73,8 +75,8 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'bariloche-aereo': {
     "slug": "bariloche-aereo",
     "title": "Bariloche Aéreo — Escapada a la Patagonia desde Córdoba | CheTour Viajes",
-    "description": "Bariloche Aéreo: escapada a San Carlos de Bariloche con vuelo desde Córdoba (Aerolíneas Argentinas), alojamiento con desayuno en hoteles Tierra Gaucha o Kenton, traslados in/out y asistencia médica. 6 salidas entre febrero y junio, 6 o 7 días. Desde $620.000 por persona en base doble.",
-    "price": 620000,
+    "description": `Bariloche Aéreo: escapada a San Carlos de Bariloche con vuelo desde Córdoba (Aerolíneas Argentinas), alojamiento con desayuno en hoteles Tierra Gaucha o Kenton, traslados in/out y asistencia médica. ${bariloche.cantidad} salidas entre ${bariloche.primerMes} y ${bariloche.ultimoMes}, ${bariloche.duracion}. Desde ${bariloche.desdeTexto} por persona en base doble.`,
+    "price": bariloche.desde,
     "currencyPrefix": "$",
     "initialQty": 2,
     "waLabel": "Bariloche Aéreo",
