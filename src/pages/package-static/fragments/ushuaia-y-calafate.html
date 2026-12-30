@@ -10,7 +10,7 @@
             <div class="product-badges">
               <span class="badge-pill highlight">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-                7 u 8 días
+                {{ushuaia-y-calafate.duracion}}
               </span>
               <span class="badge-pill">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
@@ -81,7 +81,7 @@
       <div class="detail-content">
         <!-- Narrativa de Apertura -->
         <p class="narrative-lead reveal">
-          <strong>El fin del mundo y los glaciares: Ushuaia y El Calafate en un mismo viaje.</strong> Una salida aérea desde Córdoba con Aerolíneas Argentinas, alojamiento con desayuno, traslados in/out y excursiones a los Parques Nacionales Tierra del Fuego y Los Glaciares. Cinco fechas entre enero y marzo, de 7 u 8 días.
+          <strong>El fin del mundo y los glaciares: Ushuaia y El Calafate en un mismo viaje.</strong> Una salida aérea desde Córdoba con Aerolíneas Argentinas, alojamiento con desayuno, traslados in/out y excursiones a los Parques Nacionales Tierra del Fuego y Los Glaciares. Cinco fechas entre enero y marzo, de {{ushuaia-y-calafate.duracion}}.
         </p>
 
         <!-- Highlights Rápidos -->
@@ -181,7 +181,7 @@
                   <span class="tl-day">Regreso</span>
                   <h3 class="tl-location">Vuelo a Córdoba</h3>
                 </div>
-                <p>Traslado de salida y vuelo de regreso a Córdoba al cierre del programa, según la duración de la salida (7 u 8 días).</p>
+                <p>Traslado de salida y vuelo de regreso a Córdoba al cierre del programa, según la duración de la salida ({{ushuaia-y-calafate.duracion}}).</p>
                 <div class="tl-tags">
                   <span class="tl-tag">Traslado out</span>
                 </div>
@@ -290,7 +290,7 @@
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-                  <span>El <b>precio y la duración</b> (7 u 8 días) varían según el mes y la fecha de salida.</span>
+                  <span>El <b>precio y la duración</b> ({{ushuaia-y-calafate.duracion}}) varían según el mes y la fecha de salida.</span>
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
@@ -390,7 +390,7 @@
         <ul class="book-specs">
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            <span>Duración: <strong>7 u 8 días según la salida</strong></span>
+            <span>Duración: <strong>{{ushuaia-y-calafate.duracion}} según la salida</strong></span>
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
@@ -429,9 +429,9 @@
         <details class="tax-breakdown">
           <summary class="tax-summary">Ver precios por mes de salida</summary>
           <div class="tax-details">
-            • Enero (9 y 16): <b>${{ushuaia-y-calafate.t1}}</b> por persona (base doble).<br>
-            • Febrero (9 y 13): <b>${{ushuaia-y-calafate.t2}}</b> por persona.<br>
-            • Marzo (20): <b>${{ushuaia-y-calafate.t3}}</b> por persona.
+            • Enero ({{ushuaia-y-calafate.r1}}): <b>${{ushuaia-y-calafate.t1}}</b> por persona (base doble).<br>
+            • Febrero ({{ushuaia-y-calafate.r2}}): <b>${{ushuaia-y-calafate.t2}}</b> por persona.<br>
+            • Marzo ({{ushuaia-y-calafate.r3}}): <b>${{ushuaia-y-calafate.t3}}</b> por persona.
           </div>
         </details>
 
@@ -507,7 +507,7 @@
             </div>
             <div class="rec-card-body">
               <h3>Neuquén y Caviahue</h3>
-              <p class="rec-card-meta">5 días / 4 noches · Salida {{neuquen-y-caviahue.f1}}</p>
+              <p class="rec-card-meta">{{neuquen-y-caviahue.dias}} días / {{neuquen-y-caviahue.noches}} noches · Salida {{neuquen-y-caviahue.f1}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">Escapada aérea a Caviahue con excursión a las Termas de Copahue.</p>
               <div class="rec-card-foot">
                 <span class="rec-card-price">${{neuquen-y-caviahue.precio}}</span>
@@ -524,7 +524,7 @@
             </div>
             <div class="rec-card-body">
               <h3>Cataratas del Iguazú Aéreo</h3>
-              <p class="rec-card-meta">4 o 5 días · Salidas de enero a junio</p>
+              <p class="rec-card-meta">{{cataratas-del-iguazu-aereo.duracion}} · {{cataratas-del-iguazu-aereo.salidasRec}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">Escapada a Puerto Iguazú con vuelo de Aerolíneas, hotel y excursiones a las Cataratas.</p>
               <div class="rec-card-foot">
                 <span class="rec-card-price">${{cataratas-del-iguazu-aereo.precio}}</span>

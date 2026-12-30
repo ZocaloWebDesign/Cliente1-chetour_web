@@ -71,8 +71,20 @@ function resumir({ duracion, salidas, salidasAnunciadas }: Paquete) {
 
 export const bariloche = resumir(barilocheAereo)
 
-type Fila = { texto: string; monto: number }
-type Entrada = { moneda: string; desde: boolean; precio: number | null; tarifas: Fila[]; cargos: Fila[]; fechas: string[]; oculto?: boolean }
+type Fila = { texto: string; monto: number; editable?: string; prefijo?: string }
+type Entrada = {
+  moneda: string
+  desde: boolean
+  precio: number | null
+  tarifas: Fila[]
+  cargos: Fila[]
+  fechas: string[]
+  dias: number | null
+  noches: number | null
+  duracion: string | null
+  salidas: string
+  oculto?: boolean
+}
 
 const CATALOGO = catalogo as Record<string, Entrada>
 const numero = (n: number) => n.toLocaleString('es-AR')
@@ -81,6 +93,26 @@ function entrada(slug: string) {
   const p = CATALOGO[slug]
   if (!p) throw new Error(`Paquete desconocido: ${slug}`)
   return p
+}
+
+/**
+ * Resumen de salidas de la tarjeta. Con fechas cargadas se calcula ("4 fechas:
+ * marzo y abril"); sin ellas, es el texto que se editó.
+ */
+export function salidasDe(slug: string): string {
+  const p = entrada(slug)
+  if (p.salidas || !p.fechas.length) return p.salidas
+  const fechas = p.fechas.flatMap((f) => {
+    const [dias, mes] = f.split(' de ')
+    return dias.match(/\d+/g)!.map((dia) => ({ dia, mes }))
+  })
+  const orden = (mes: string) => MESES.indexOf(mes)
+  const meses = [...new Set(fechas.map((f) => f.mes))].sort((a, b) => orden(a) - orden(b))
+  if (fechas.length === 1) return `Salida: ${p.fechas[0]}`
+  if (fechas.length === 2) return `Salidas: ${fechas.map((f) => `${f.dia} ${f.mes.slice(0, 3)}`).join(' y ')}`
+  if (meses.length === 1) return `${fechas.length} fechas en ${meses[0]}`
+  const rango = meses.length === 2 ? meses.join(' y ') : `${meses[0]} a ${meses.at(-1)}`
+  return `${fechas.length} fechas: ${rango}`
 }
 
 /** Con tabla de tarifas, el precio publicado es la menor: nunca se contradicen. */
@@ -93,7 +125,9 @@ export function precioDe(slug: string): number {
 
 export function precioTexto(slug: string) {
   const p = entrada(slug)
-  return `${p.desde ? 'Desde ' : ''}${p.moneda === '$' ? '$' : 'USD '}${numero(precioDe(slug))}`
+  const precio = precioDe(slug)
+  if (!precio) return 'Consultar'
+  return `${p.desde ? 'Desde ' : ''}${p.moneda === '$' ? '$' : 'USD '}${numero(precio)}`
 }
 
 export function estaOculto(slug: string): boolean {
@@ -106,12 +140,19 @@ function valor(slug: string, campo: string): string | undefined {
   const p = CATALOGO[slug]
   if (!p) return undefined
   if (campo === 'precio') return numero(precioDe(slug))
+  if (campo === 'precioCorto') return precioTexto(slug)
+  if (campo === 'dias') return p.dias?.toString()
+  if (campo === 'noches') return p.noches?.toString()
+  if (campo === 'duracion') return p.duracion ?? undefined
+  if (campo === 'salidasRec') return salidasDe(slug).replace('fechas:', 'fechas,').replace('Salidas:', entrada(slug).fechas.length ? 'Salidas' : 'Salidas de')
   if (campo === 'x2') return numero(precioDe(slug) * 2)
   if (campo === 'maximo') return p.tarifas.length ? numero(Math.max(...p.tarifas.map((t) => t.monto))) : undefined
-  const [, tipo, n] = campo.match(/^([tcfF])(\d+)$/) ?? []
+  const [, tipo, n] = campo.match(/^([tcfFr])(\d+)$/) ?? []
   const i = Number(n) - 1
   if (tipo === 't') return p.tarifas[i] && numero(p.tarifas[i].monto)
   if (tipo === 'c') return p.cargos[i] && numero(p.cargos[i].monto)
+  // r1 = texto editable de la primera fila de la tabla
+  if (tipo === 'r') return p.tarifas[i]?.editable
   // f1 = "6 de julio"; F1 = "6 de Julio"
   if (tipo === 'f') return p.fechas[i]
   if (tipo === 'F') return p.fechas[i]?.replace(/de (\p{L})/u, (_, l: string) => `de ${l.toUpperCase()}`)

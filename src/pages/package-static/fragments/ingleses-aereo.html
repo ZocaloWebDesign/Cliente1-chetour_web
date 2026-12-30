@@ -10,7 +10,7 @@
             <div class="product-badges">
               <span class="badge-pill highlight">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-                8 días / 7 noches
+                {{ingleses-aereo.dias}} días / {{ingleses-aereo.noches}} noches
               </span>
               <span class="badge-pill">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
@@ -81,7 +81,7 @@
       <div class="detail-content">
         <!-- Narrativa de Apertura -->
         <p class="narrative-lead reveal">
-          <strong>Ingleses, una de las playas más extensas del norte de Florianópolis, con vuelo desde Córdoba.</strong> Ocho días con aéreo desde Córdoba, traslados in/out, 7 noches de alojamiento con desayuno, coordinador en viaje y asistencia al viajero en destino. Salidas todo el año, consultando fechas.
+          <strong>Ingleses, una de las playas más extensas del norte de Florianópolis, con vuelo desde Córdoba.</strong> Ocho días con aéreo desde Córdoba, traslados in/out, {{ingleses-aereo.noches}} noches de alojamiento con desayuno, coordinador en viaje y asistencia al viajero en destino. Salidas todo el año, consultando fechas.
         </p>
 
         <!-- Highlights Rápidos -->
@@ -121,7 +121,7 @@
           <div class="section-block-head reveal">
             <span class="eyebrow">El viaje en detalle</span>
             <h2>El Recorrido</h2>
-            <p>Volás desde Córdoba, te trasladan al hotel y pasás 7 noches en Ingleses, con tiempo libre para disfrutar de sus playas.</p>
+            <p>Volás desde Córdoba, te trasladan al hotel y pasás {{ingleses-aereo.noches}} noches en Ingleses, con tiempo libre para disfrutar de sus playas.</p>
           </div>
 
           <div class="timeline">
@@ -149,9 +149,9 @@
                   <span class="tl-day">Estadía</span>
                   <h3 class="tl-location">Ingleses</h3>
                 </div>
-                <p>7 noches de alojamiento en Ingleses, con desayuno incluido. Tiempo libre para disfrutar de una de las playas más extensas del norte de Florianópolis, con coordinador en viaje y asistencia al viajero en destino.</p>
+                <p>{{ingleses-aereo.noches}} noches de alojamiento en Ingleses, con desayuno incluido. Tiempo libre para disfrutar de una de las playas más extensas del norte de Florianópolis, con coordinador en viaje y asistencia al viajero en destino.</p>
                 <div class="tl-tags">
-                  <span class="tl-tag">7 noches</span>
+                  <span class="tl-tag">{{ingleses-aereo.noches}} noches</span>
                   <span class="tl-tag">Desayuno incluido</span>
                   <span class="tl-tag">Coordinador en viaje</span>
                 </div>
@@ -166,9 +166,9 @@
                   <span class="tl-day">Regreso</span>
                   <h3 class="tl-location">Vuelta en avión</h3>
                 </div>
-                <p>Al cierre de las 7 noches, emprendemos el regreso en avión, completando los 8 días del programa.</p>
+                <p>Al cierre de las {{ingleses-aereo.noches}} noches, emprendemos el regreso en avión, completando los {{ingleses-aereo.dias}} días del programa.</p>
                 <div class="tl-tags">
-                  <span class="tl-tag">8 días en total</span>
+                  <span class="tl-tag">{{ingleses-aereo.dias}} días en total</span>
                 </div>
               </div>
             </div>
@@ -192,7 +192,7 @@
               <div class="spec-card-body">
                 <span class="spec-tag">Alojamiento</span>
                 <h3>Ingleses</h3>
-                <p>7 noches con desayuno incluido.</p>
+                <p>{{ingleses-aereo.noches}} noches con desayuno incluido.</p>
               </div>
             </div>
 
@@ -237,7 +237,7 @@
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span><b>7 noches</b> de alojamiento.</span>
+                  <span><b>{{ingleses-aereo.noches}} noches</b> de alojamiento.</span>
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
@@ -371,7 +371,7 @@
         <ul class="book-specs">
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            <span>Duración: <strong>8 días / 7 noches</strong></span>
+            <span>Duración: <strong>{{ingleses-aereo.dias}} días / {{ingleses-aereo.noches}} noches</strong></span>
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
@@ -472,10 +472,10 @@
             </div>
             <div class="rec-card-body">
               <h3>Canasvieiras Aéreo</h3>
-              <p class="rec-card-meta">8 días / 7 noches · Salidas de enero a marzo</p>
+              <p class="rec-card-meta">{{canasvieiras-aereo.dias}} días / {{canasvieiras-aereo.noches}} noches · {{canasvieiras-aereo.salidasRec}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">La playa vecina, en el mismo norte de Florianópolis, con vuelo y traslados.</p>
               <div class="rec-card-foot">
-                <span class="rec-card-price">Consultar</span>
+                <span class="rec-card-price">{{canasvieiras-aereo.precioCorto}}</span>
                 <a class="btn btn-outline" href="/paquetes/canasvieiras-aereo">Ver detalle</a>
               </div>
             </div>
@@ -489,7 +489,7 @@
             </div>
             <div class="rec-card-body">
               <h3>Bombinhas Aéreo</h3>
-              <p class="rec-card-meta">8 días / 7 noches · Salidas todo el año</p>
+              <p class="rec-card-meta">{{bombinhas-aereo.dias}} días / {{bombinhas-aereo.noches}} noches · {{bombinhas-aereo.salidasRec}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">Aguas cristalinas ideales para el buceo, con vuelo desde Córdoba.</p>
               <div class="rec-card-foot">
                 <span class="rec-card-price">Desde USD {{bombinhas-aereo.precio}}</span>
@@ -506,10 +506,10 @@
             </div>
             <div class="rec-card-body">
               <h3>Camboriú Aéreo</h3>
-              <p class="rec-card-meta">8 días / 7 noches · Salidas de enero a marzo</p>
+              <p class="rec-card-meta">{{camboriu-aereo.dias}} días / {{camboriu-aereo.noches}} noches · {{camboriu-aereo.salidasRec}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">Siete noches en Balneário Camboriú, con vuelo y traslados, en el Hotel Sagres.</p>
               <div class="rec-card-foot">
-                <span class="rec-card-price">Consultar</span>
+                <span class="rec-card-price">{{camboriu-aereo.precioCorto}}</span>
                 <a class="btn btn-outline" href="/paquetes/camboriu-aereo">Ver detalle</a>
               </div>
             </div>

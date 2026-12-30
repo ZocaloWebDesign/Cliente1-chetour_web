@@ -13,6 +13,7 @@ function exigir(condicion, mensaje) {
 }
 const entero = (n, min, max) => Number.isInteger(n) && n >= min && n <= max
 const monto = (n) => entero(n, 1, 100_000_000)
+const texto = (t) => typeof t === 'string' && /^[^<>{}]{1,60}$/.test(t)
 // Los textos van dentro de HTML: solo se aceptan fechas como "6 de julio" o "10 y 23 de marzo".
 const FECHA = /^\d{1,2}(, \d{1,2})*( y \d{1,2})? de (enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)$/
 
@@ -55,10 +56,16 @@ for (const { id, oculta, props } of secciones) {
     exigir(valido(props[clave]), `${id}: ${clave}`)
     return props[clave]
   }
-  if (p.precio !== null && p.tarifas.length === 0) p.precio = tomar('precio', monto)
+  // precio 0 = "Consultar", solo en los paquetes que se publicaron así
+  if (p.precio !== null && p.tarifas.length === 0) p.precio = tomar('precio', p.precio === 0 ? (n) => n === 0 || monto(n) : monto)
   p.tarifas.forEach((t, i) => (t.monto = tomar(`t${i + 1}`, monto)))
+  p.tarifas.forEach((t, i) => t.editable !== undefined && (t.editable = tomar(`r${i + 1}`, texto)))
   p.cargos.forEach((c, i) => (c.monto = tomar(`c${i + 1}`, monto)))
   p.fechas = p.fechas.map((_, i) => tomar(`f${i + 1}`, (f) => typeof f === 'string' && FECHA.test(f)))
+  if (p.dias !== null) p.dias = tomar('dias', (n) => entero(n, 1, 60))
+  if (p.noches !== null) p.noches = tomar('noches', (n) => entero(n, 1, 60))
+  if (p.duracion !== null) p.duracion = tomar('duracion', texto)
+  if (p.fechas.length === 0) p.salidas = tomar('salidas', texto)
   p.oculto = oculta === true || undefined
   actualizados++
 }

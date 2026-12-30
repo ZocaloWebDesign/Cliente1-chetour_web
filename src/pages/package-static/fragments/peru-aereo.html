@@ -10,7 +10,7 @@
             <div class="product-badges">
               <span class="badge-pill highlight">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-                8 días / 7 noches
+                {{peru-aereo.dias}} días / {{peru-aereo.noches}} noches
               </span>
               <span class="badge-pill">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
@@ -81,7 +81,7 @@
       <div class="detail-content">
         <!-- Narrativa de Apertura -->
         <p class="narrative-lead reveal">
-          <strong>Cusco, el Valle Sagrado y Machu Picchu, con la energía de Lima de fondo.</strong> Una salida con conectividad aérea, alojamiento con desayuno y media pensión según el tramo, traslados en destino, excursiones a los sitios imperdibles del Perú, asistencia médica y coordinación permanente. Salida fija el {{peru-aereo.f1}}, 8 días / 7 noches.
+          <strong>Cusco, el Valle Sagrado y Machu Picchu, con la energía de Lima de fondo.</strong> Una salida con conectividad aérea, alojamiento con desayuno y media pensión según el tramo, traslados en destino, excursiones a los sitios imperdibles del Perú, asistencia médica y coordinación permanente. Salida fija el {{peru-aereo.f1}}, {{peru-aereo.dias}} días / {{peru-aereo.noches}} noches.
         </p>
 
         <!-- Highlights Rápidos -->
@@ -303,7 +303,7 @@
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-                  <span><b>Salida única:</b> {{peru-aereo.f1}}, por 8 días / 7 noches.</span>
+                  <span><b>Salida única:</b> {{peru-aereo.f1}}, por {{peru-aereo.dias}} días / {{peru-aereo.noches}} noches.</span>
                 </li>
               </ul>
             </div>
@@ -359,7 +359,7 @@
             <details class="faq-item">
               <summary>¿Cuándo es la salida?</summary>
               <div class="faq-content">
-                El {{peru-aereo.f1}}, por 8 días / 7 noches recorriendo Lima, Cusco, el Valle Sagrado de los Incas y Machu Picchu.
+                El {{peru-aereo.f1}}, por {{peru-aereo.dias}} días / {{peru-aereo.noches}} noches recorriendo Lima, Cusco, el Valle Sagrado de los Incas y Machu Picchu.
               </div>
             </details>
             <details class="faq-item">
@@ -399,7 +399,7 @@
         <ul class="book-specs">
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            <span>Duración: <strong>8 días / 7 noches</strong></span>
+            <span>Duración: <strong>{{peru-aereo.dias}} días / {{peru-aereo.noches}} noches</strong></span>
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
@@ -500,7 +500,7 @@
             </div>
             <div class="rec-card-body">
               <h3>Perú y Bolivia</h3>
-              <p class="rec-card-meta">17 días · 6 fechas, abril a noviembre</p>
+              <p class="rec-card-meta">{{peru-y-bolivia-bus.dias}} días · {{peru-y-bolivia-bus.salidasRec}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">La Paz, el Lago Titicaca y Cusco, en un circuito en bus por Bolivia y Perú.</p>
               <div class="rec-card-foot">
                 <span class="rec-card-price">USD {{peru-y-bolivia-bus.precio}}</span>
@@ -517,7 +517,7 @@
             </div>
             <div class="rec-card-body">
               <h3>Crucero por Fiordos y Glaciares Chilenos</h3>
-              <p class="rec-card-meta">Travesía de 4 noches · Salida {{crucero-fiordos-glaciares-chilenos.f1}}</p>
+              <p class="rec-card-meta">Travesía de {{crucero-fiordos-glaciares-chilenos.noches}} noches · Salida {{crucero-fiordos-glaciares-chilenos.f1}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">Navegación por los fiordos patagónicos entre glaciares y témpanos, con extensión a El Calafate.</p>
               <div class="rec-card-foot">
                 <span class="rec-card-price">USD {{crucero-fiordos-glaciares-chilenos.precio}}</span>
@@ -534,7 +534,7 @@
             </div>
             <div class="rec-card-body">
               <h3>Salta, Humahuaca y Cafayate</h3>
-              <p class="rec-card-meta">5 días · Salida {{salta-humahuaca-cafayate.f1}}</p>
+              <p class="rec-card-meta">{{salta-humahuaca-cafayate.dias}} días · Salida {{salta-humahuaca-cafayate.f1}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">Cerro de colores, castillos de arena roja y peña salteña, con todo incluido.</p>
               <div class="rec-card-foot">
                 <span class="rec-card-price">${{salta-humahuaca-cafayate.precio}}</span>

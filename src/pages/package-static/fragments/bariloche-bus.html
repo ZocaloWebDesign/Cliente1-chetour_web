@@ -10,7 +10,7 @@
             <div class="product-badges">
               <span class="badge-pill highlight">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-                7 días / 5 noches
+                {{bariloche-bus.dias}} días / {{bariloche-bus.noches}} noches
               </span>
               <span class="badge-pill">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
@@ -165,7 +165,7 @@
                   <span class="tl-day">Estadía</span>
                   <h3 class="tl-location">San Carlos de Bariloche</h3>
                 </div>
-                <p>5 noches en Bariloche con desayuno y cena incluidos, y asistencia médica. Tiempo libre para recorrer la ciudad, los lagos y la montaña.</p>
+                <p>{{bariloche-bus.noches}} noches en Bariloche con desayuno y cena incluidos, y asistencia médica. Tiempo libre para recorrer la ciudad, los lagos y la montaña.</p>
                 <div class="tl-tags">
                   <span class="tl-tag">Tiempo libre</span>
                   <span class="tl-tag">Asistencia médica</span>
@@ -181,9 +181,9 @@
                   <span class="tl-day">Regreso</span>
                   <h3 class="tl-location">Vuelta en bus</h3>
                 </div>
-                <p>Al cierre del circuito, emprendemos el regreso en bus, completando los 7 días del programa.</p>
+                <p>Al cierre del circuito, emprendemos el regreso en bus, completando los {{bariloche-bus.dias}} días del programa.</p>
                 <div class="tl-tags">
-                  <span class="tl-tag">7 días en total</span>
+                  <span class="tl-tag">{{bariloche-bus.dias}} días en total</span>
                 </div>
               </div>
             </div>
@@ -207,7 +207,7 @@
               <div class="spec-card-body">
                 <span class="spec-tag">Alojamiento</span>
                 <h3>Hotel Cambria</h3>
-                <p>5 noches con régimen de media pensión (desayuno y cena).</p>
+                <p>{{bariloche-bus.noches}} noches con régimen de media pensión (desayuno y cena).</p>
               </div>
             </div>
 
@@ -270,7 +270,7 @@
               <ul>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-                  <span><b>Duración:</b> 7 días / 5 noches, con 4 fechas fijas en marzo y abril.</span>
+                  <span><b>Duración:</b> {{bariloche-bus.dias}} días / {{bariloche-bus.noches}} noches, con 4 fechas fijas en marzo y abril.</span>
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
@@ -336,7 +336,7 @@
             <details class="faq-item">
               <summary>¿Cuántos días dura?</summary>
               <div class="faq-content">
-                7 días / 5 noches en San Carlos de Bariloche, con tiempo libre para recorrer la ciudad, los lagos y la montaña.
+                {{bariloche-bus.dias}} días / {{bariloche-bus.noches}} noches en San Carlos de Bariloche, con tiempo libre para recorrer la ciudad, los lagos y la montaña.
               </div>
             </details>
             <details class="faq-item">
@@ -370,7 +370,7 @@
         <ul class="book-specs">
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            <span>Duración: <strong>7 días / 5 noches</strong></span>
+            <span>Duración: <strong>{{bariloche-bus.dias}} días / {{bariloche-bus.noches}} noches</strong></span>
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
@@ -470,7 +470,7 @@
             </div>
             <div class="rec-card-body">
               <h3>Cataratas del Iguazú en Bus</h3>
-              <p class="rec-card-meta">7 días / 4 noches · 17 fechas, marzo a junio</p>
+              <p class="rec-card-meta">{{cataratas-del-iguazu-bus.dias}} días / {{cataratas-del-iguazu-bus.noches}} noches · {{cataratas-del-iguazu-bus.salidasRec}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">San Ignacio, Wanda y las Cataratas de los dos lados, en bus mix.</p>
               <div class="rec-card-foot">
                 <span class="rec-card-price">${{cataratas-del-iguazu-bus.precio}}</span>
@@ -487,7 +487,7 @@
             </div>
             <div class="rec-card-body">
               <h3>San Juan Bajo las Estrellas</h3>
-              <p class="rec-card-meta">7 días · Salida {{san-juan-bajo-las-estrellas-bus.f1}}</p>
+              <p class="rec-card-meta">{{san-juan-bajo-las-estrellas-bus.dias}} días · Salida {{san-juan-bajo-las-estrellas-bus.f1}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">Astroturismo, montaña y vinos, en bus cama 5★.</p>
               <div class="rec-card-foot">
                 <span class="rec-card-price">${{san-juan-bajo-las-estrellas-bus.precio}}</span>
@@ -504,7 +504,7 @@
             </div>
             <div class="rec-card-body">
               <h3>Talampaya con Luna Llena, Laguna Brava y Valle de la Luna</h3>
-              <p class="rec-card-meta">6 días · Salida {{talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-bus.f1}}</p>
+              <p class="rec-card-meta">{{talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-bus.dias}} días · Salida {{talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-bus.f1}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">Valle de la Luna, Talampaya bajo la luna llena y Laguna Brava, en bus cama 5 estrellas.</p>
               <div class="rec-card-foot">
                 <span class="rec-card-price">${{talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-bus.precio}}</span>

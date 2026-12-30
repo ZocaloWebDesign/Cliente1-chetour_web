@@ -10,7 +10,7 @@
             <div class="product-badges">
               <span class="badge-pill highlight">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-                10 días / 7 noches
+                {{bombinhas-bus.dias}} días / {{bombinhas-bus.noches}} noches
               </span>
               <span class="badge-pill">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
@@ -81,7 +81,7 @@
       <div class="detail-content">
         <!-- Narrativa de Apertura -->
         <p class="narrative-lead reveal">
-          <strong>Bombinhas, con sus aguas cristalinas ideales para el buceo en Santa Catarina.</strong> Diez días en bus mix de última generación (semicama o cama), con traslados in/out, 7 noches de alojamiento con desayuno, coordinador en viaje y asistencia al viajero en destino. Cuatro fechas fijas en abril.
+          <strong>Bombinhas, con sus aguas cristalinas ideales para el buceo en Santa Catarina.</strong> Diez días en bus mix de última generación (semicama o cama), con traslados in/out, {{bombinhas-bus.noches}} noches de alojamiento con desayuno, coordinador en viaje y asistencia al viajero en destino. Cuatro fechas fijas en abril.
         </p>
 
         <!-- Highlights Rápidos -->
@@ -121,7 +121,7 @@
           <div class="section-block-head reveal">
             <span class="eyebrow">El viaje en detalle</span>
             <h2>El Recorrido</h2>
-            <p>Salís en bus, viajás con coordinador y pasás 7 noches en Bombinhas, con tiempo libre para disfrutar de sus playas.</p>
+            <p>Salís en bus, viajás con coordinador y pasás {{bombinhas-bus.noches}} noches en Bombinhas, con tiempo libre para disfrutar de sus playas.</p>
           </div>
 
           <div class="timeline">
@@ -149,9 +149,9 @@
                   <span class="tl-day">Estadía</span>
                   <h3 class="tl-location">Bombinhas</h3>
                 </div>
-                <p>7 noches de alojamiento en Bombinhas, con desayuno incluido y traslados in/out. Tiempo libre para disfrutar de sus playas de aguas cristalinas, ideales para el buceo, con asistencia al viajero en destino.</p>
+                <p>{{bombinhas-bus.noches}} noches de alojamiento en Bombinhas, con desayuno incluido y traslados in/out. Tiempo libre para disfrutar de sus playas de aguas cristalinas, ideales para el buceo, con asistencia al viajero en destino.</p>
                 <div class="tl-tags">
-                  <span class="tl-tag">7 noches</span>
+                  <span class="tl-tag">{{bombinhas-bus.noches}} noches</span>
                   <span class="tl-tag">Desayuno incluido</span>
                   <span class="tl-tag">Traslados in/out</span>
                 </div>
@@ -166,9 +166,9 @@
                   <span class="tl-day">Regreso</span>
                   <h3 class="tl-location">Vuelta en bus</h3>
                 </div>
-                <p>Al cierre de las 7 noches, emprendemos el regreso en bus, completando los 10 días del programa.</p>
+                <p>Al cierre de las {{bombinhas-bus.noches}} noches, emprendemos el regreso en bus, completando los {{bombinhas-bus.dias}} días del programa.</p>
                 <div class="tl-tags">
-                  <span class="tl-tag">10 días en total</span>
+                  <span class="tl-tag">{{bombinhas-bus.dias}} días en total</span>
                 </div>
               </div>
             </div>
@@ -192,7 +192,7 @@
               <div class="spec-card-body">
                 <span class="spec-tag">Alojamiento</span>
                 <h3>Bombinhas</h3>
-                <p>7 noches con desayuno incluido.</p>
+                <p>{{bombinhas-bus.noches}} noches con desayuno incluido.</p>
               </div>
             </div>
 
@@ -237,7 +237,7 @@
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span><b>7 noches</b> de alojamiento.</span>
+                  <span><b>{{bombinhas-bus.noches}} noches</b> de alojamiento.</span>
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
@@ -271,7 +271,7 @@
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-                  <span><b>Duración:</b> 10 días, 7 noches.</span>
+                  <span><b>Duración:</b> {{bombinhas-bus.dias}} días, {{bombinhas-bus.noches}} noches.</span>
                 </li>
               </ul>
             </div>
@@ -321,7 +321,7 @@
             <details class="faq-item">
               <summary>¿Qué incluye el precio?</summary>
               <div class="faq-content">
-                USD {{bombinhas-bus.precio}} por persona en base doble: salida en bus semicama o cama, traslados in/out, 7 noches de alojamiento con desayuno, coordinador en viaje y asistencia al viajero en destino.
+                USD {{bombinhas-bus.precio}} por persona en base doble: salida en bus semicama o cama, traslados in/out, {{bombinhas-bus.noches}} noches de alojamiento con desayuno, coordinador en viaje y asistencia al viajero en destino.
               </div>
             </details>
             <details class="faq-item">
@@ -367,7 +367,7 @@
         <ul class="book-specs">
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            <span>Duración: <strong>10 días / 7 noches</strong></span>
+            <span>Duración: <strong>{{bombinhas-bus.dias}} días / {{bombinhas-bus.noches}} noches</strong></span>
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
@@ -408,7 +408,7 @@
           <div class="tax-details">
             • Fechas de salida: {{bombinhas-bus.f1}}.<br>
             • Transporte en bus mix última generación (semicama o cama).<br>
-            • 7 noches de alojamiento con desayuno incluido.<br>
+            • {{bombinhas-bus.noches}} noches de alojamiento con desayuno incluido.<br>
             • Coordinador en viaje y asistencia al viajero en destino.
           </div>
         </details>
@@ -468,7 +468,7 @@
             </div>
             <div class="rec-card-body">
               <h3>Bombas</h3>
-              <p class="rec-card-meta">10 días / 7 noches · Salidas todo el año</p>
+              <p class="rec-card-meta">{{bombas-bus.dias}} días / {{bombas-bus.noches}} noches · {{bombas-bus.salidasRec}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">Siete noches en la Praia de Bombas, la playa tranquila junto a Bombinhas.</p>
               <div class="rec-card-foot">
                 <span class="rec-card-price">USD {{bombas-bus.precio}}</span>
@@ -485,7 +485,7 @@
             </div>
             <div class="rec-card-body">
               <h3>Quatro Ilhas</h3>
-              <p class="rec-card-meta">10 días / 7 noches · Salidas todo el año</p>
+              <p class="rec-card-meta">{{quatro-ilhas.dias}} días / {{quatro-ilhas.noches}} noches · {{quatro-ilhas.salidasRec}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">Siete noches en la zona de Quatro Ilhas, también en Bombinhas, en bus mix última generación.</p>
               <div class="rec-card-foot">
                 <span class="rec-card-price">USD {{quatro-ilhas.precio}}</span>
@@ -502,7 +502,7 @@
             </div>
             <div class="rec-card-body">
               <h3>Bombinhas Aéreo</h3>
-              <p class="rec-card-meta">8 días / 7 noches · Salidas todo el año</p>
+              <p class="rec-card-meta">{{bombinhas-aereo.dias}} días / {{bombinhas-aereo.noches}} noches · {{bombinhas-aereo.salidasRec}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">El mismo destino, pero con vuelo desde Córdoba en vez de bus.</p>
               <div class="rec-card-foot">
                 <span class="rec-card-price">Desde USD {{bombinhas-aereo.precio}}</span>

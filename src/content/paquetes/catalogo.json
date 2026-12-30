@@ -26,7 +26,11 @@
     ],
     "fechas": [
       "6 de julio"
-    ]
+    ],
+    "dias": 16,
+    "noches": null,
+    "duracion": null,
+    "salidas": ""
   },
   "bariloche-bus": {
     "nombre": "Bariloche en Bus",
@@ -41,7 +45,11 @@
       "23 de marzo",
       "4 de abril",
       "9 de abril"
-    ]
+    ],
+    "dias": 7,
+    "noches": 5,
+    "duracion": null,
+    "salidas": ""
   },
   "camboriu-bus": {
     "nombre": "Camboriú en Bus",
@@ -52,35 +60,51 @@
     "tarifas": [
       {
         "texto": "19 de diciembre de 2026",
-        "monto": 599
+        "monto": 599,
+        "editable": "19 de diciembre de 2026",
+        "prefijo": ""
       },
       {
         "texto": "Enero 2027: del 2 al 23",
-        "monto": 649
+        "monto": 649,
+        "editable": "del 2 al 23",
+        "prefijo": "Enero 2027"
       },
       {
         "texto": "Enero 2027: 26 y 30",
-        "monto": 599
+        "monto": 599,
+        "editable": "26 y 30",
+        "prefijo": "Enero 2027"
       },
       {
         "texto": "Febrero 2027: del 2 al 20",
-        "monto": 599
+        "monto": 599,
+        "editable": "del 2 al 20",
+        "prefijo": "Febrero 2027"
       },
       {
         "texto": "Febrero 2027: 23 y 27",
-        "monto": 549
+        "monto": 549,
+        "editable": "23 y 27",
+        "prefijo": "Febrero 2027"
       },
       {
         "texto": "Marzo 2027: 2, 6 y 9",
-        "monto": 549
+        "monto": 549,
+        "editable": "2, 6 y 9",
+        "prefijo": "Marzo 2027"
       },
       {
         "texto": "Marzo 2027: del 13 al 30",
-        "monto": 499
+        "monto": 499,
+        "editable": "del 13 al 30",
+        "prefijo": "Marzo 2027"
       },
       {
         "texto": "Abril 2027: 3, 10, 17 y 24",
-        "monto": 449
+        "monto": 449,
+        "editable": "3, 10, 17 y 24",
+        "prefijo": "Abril 2027"
       }
     ],
     "cargos": [
@@ -89,17 +113,25 @@
         "monto": 125
       }
     ],
-    "fechas": []
+    "fechas": [],
+    "dias": 10,
+    "noches": 7,
+    "duracion": null,
+    "salidas": "Temporada 2026 / 2027"
   },
   "canasvieiras-aereo": {
     "nombre": "Canasvieiras Aéreo",
     "categoria": "Sur de Brasil",
     "moneda": "USD",
     "desde": false,
-    "precio": null,
+    "precio": 0,
     "tarifas": [],
     "cargos": [],
-    "fechas": []
+    "fechas": [],
+    "dias": 8,
+    "noches": 7,
+    "duracion": null,
+    "salidas": "Salidas: enero a marzo"
   },
   "cataratas-del-iguazu-aereo": {
     "nombre": "Cataratas del Iguazú Aéreo",
@@ -109,7 +141,11 @@
     "precio": 840000,
     "tarifas": [],
     "cargos": [],
-    "fechas": []
+    "fechas": [],
+    "dias": null,
+    "noches": null,
+    "duracion": "4 o 5 días",
+    "salidas": "11 fechas: enero a junio"
   },
   "crucero-fiordos-glaciares-chilenos": {
     "nombre": "Crucero por Fiordos y Glaciares Chilenos",
@@ -134,7 +170,11 @@
     ],
     "fechas": [
       "10 de abril"
-    ]
+    ],
+    "dias": null,
+    "noches": 4,
+    "duracion": null,
+    "salidas": ""
   },
   "esencias-centroeuropeas": {
     "nombre": "Esencias Centroeuropeas",
@@ -146,7 +186,11 @@
     "cargos": [],
     "fechas": [
       "16 de junio"
-    ]
+    ],
+    "dias": null,
+    "noches": 14,
+    "duracion": null,
+    "salidas": ""
   },
   "estados-unidos-costa-a-costa": {
     "nombre": "Estados Unidos de Costa a Costa",
@@ -175,7 +219,11 @@
     ],
     "fechas": [
       "29 de abril"
-    ]
+    ],
+    "dias": 19,
+    "noches": null,
+    "duracion": null,
+    "salidas": ""
   },
   "europa-al-maximo-londres-madrid": {
     "nombre": "Europa al Máximo, de Londres a Madrid",
@@ -197,7 +245,11 @@
     "fechas": [
       "16 de mayo",
       "19 de septiembre"
-    ]
+    ],
+    "dias": 21,
+    "noches": 19,
+    "duracion": null,
+    "salidas": ""
   },
   "europa-clasica-costa-amalfitana-toscana": {
     "nombre": "Europa Clásica, con Costa Amalfitana y la Toscana",
@@ -226,7 +278,11 @@
     ],
     "fechas": [
       "12 de octubre"
-    ]
+    ],
+    "dias": 20,
+    "noches": null,
+    "duracion": null,
+    "salidas": ""
   },
   "gramado-y-canela-con-torres-bus": {
     "nombre": "Gramado y Canela con Torres",
@@ -238,7 +294,11 @@
     "cargos": [],
     "fechas": [
       "30 de marzo"
-    ]
+    ],
+    "dias": 7,
+    "noches": 4,
+    "duracion": null,
+    "salidas": ""
   },
   "neuquen-y-caviahue": {
     "nombre": "Neuquén y Caviahue",
@@ -250,7 +310,11 @@
     "cargos": [],
     "fechas": [
       "1 de abril"
-    ]
+    ],
+    "dias": 5,
+    "noches": 4,
+    "duracion": null,
+    "salidas": ""
   },
   "salta-humahuaca-cafayate": {
     "nombre": "Salta, Humahuaca y Cafayate",
@@ -271,7 +335,11 @@
     ],
     "fechas": [
       "3 de julio"
-    ]
+    ],
+    "dias": 5,
+    "noches": 4,
+    "duracion": null,
+    "salidas": ""
   },
   "san-juan-bajo-las-estrellas-bus": {
     "nombre": "San Juan Bajo las Estrellas",
@@ -292,7 +360,11 @@
     ],
     "fechas": [
       "16 de abril"
-    ]
+    ],
+    "dias": 7,
+    "noches": null,
+    "duracion": null,
+    "salidas": ""
   },
   "san-juan-bajo-las-estrellas-aereo": {
     "nombre": "San Juan Bajo las Estrellas Aéreo",
@@ -313,7 +385,11 @@
     ],
     "fechas": [
       "16 de abril"
-    ]
+    ],
+    "dias": 6,
+    "noches": null,
+    "duracion": null,
+    "salidas": ""
   },
   "talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-bus": {
     "nombre": "Talampaya con Luna Llena, Laguna Brava y Valle de la Luna",
@@ -334,7 +410,11 @@
     ],
     "fechas": [
       "29 de abril"
-    ]
+    ],
+    "dias": 6,
+    "noches": null,
+    "duracion": null,
+    "salidas": ""
   },
   "talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-aereo": {
     "nombre": "Talampaya con Luna Llena, Laguna Brava y Valle de la Luna Aéreo",
@@ -355,7 +435,11 @@
     ],
     "fechas": [
       "29 de abril"
-    ]
+    ],
+    "dias": 5,
+    "noches": null,
+    "duracion": null,
+    "salidas": ""
   },
   "ushuaia-y-calafate": {
     "nombre": "Ushuaia y Calafate",
@@ -366,19 +450,29 @@
     "tarifas": [
       {
         "texto": "Enero",
-        "monto": 1470000
+        "monto": 1470000,
+        "editable": "9 y 16",
+        "prefijo": "Enero"
       },
       {
         "texto": "Febrero",
-        "monto": 1550000
+        "monto": 1550000,
+        "editable": "9 y 13",
+        "prefijo": "Febrero"
       },
       {
         "texto": "Marzo",
-        "monto": 1375000
+        "monto": 1375000,
+        "editable": "20",
+        "prefijo": "Marzo"
       }
     ],
     "cargos": [],
-    "fechas": []
+    "fechas": [],
+    "dias": null,
+    "noches": null,
+    "duracion": "7 u 8 días",
+    "salidas": "5 fechas: enero a marzo"
   },
   "nueva-york-y-miami": {
     "nombre": "Nueva York y Miami",
@@ -407,17 +501,25 @@
     ],
     "fechas": [
       "21 de julio"
-    ]
+    ],
+    "dias": 12,
+    "noches": null,
+    "duracion": null,
+    "salidas": ""
   },
   "egipto-dubai-crucero-nilo": {
     "nombre": "Egipto y Dubái con Crucero en el Nilo",
     "categoria": "Internacionales",
     "moneda": "USD",
     "desde": false,
-    "precio": null,
+    "precio": 0,
     "tarifas": [],
     "cargos": [],
-    "fechas": []
+    "fechas": [],
+    "dias": null,
+    "noches": null,
+    "duracion": "Duración a confirmar",
+    "salidas": "Salida a confirmar"
   },
   "rio-de-janeiro": {
     "nombre": "Río de Janeiro",
@@ -429,7 +531,11 @@
     "cargos": [],
     "fechas": [
       "29 de marzo"
-    ]
+    ],
+    "dias": 8,
+    "noches": 7,
+    "duracion": null,
+    "salidas": ""
   },
   "peru-aereo": {
     "nombre": "Perú",
@@ -441,7 +547,11 @@
     "cargos": [],
     "fechas": [
       "13 de abril"
-    ]
+    ],
+    "dias": 8,
+    "noches": 7,
+    "duracion": null,
+    "salidas": ""
   },
   "peru-y-bolivia-bus": {
     "nombre": "Perú y Bolivia",
@@ -458,7 +568,11 @@
       "6 de septiembre",
       "4 de octubre",
       "8 de noviembre"
-    ]
+    ],
+    "dias": 17,
+    "noches": null,
+    "duracion": null,
+    "salidas": ""
   },
   "quatro-ilhas": {
     "nombre": "Quatro Ilhas",
@@ -468,17 +582,25 @@
     "precio": 299,
     "tarifas": [],
     "cargos": [],
-    "fechas": []
+    "fechas": [],
+    "dias": 10,
+    "noches": 7,
+    "duracion": null,
+    "salidas": "Salidas todo el año"
   },
   "disney-a-medida": {
     "nombre": "Disney a Medida",
     "categoria": "Internacionales",
     "moneda": "USD",
     "desde": false,
-    "precio": null,
+    "precio": 0,
     "tarifas": [],
     "cargos": [],
-    "fechas": []
+    "fechas": [],
+    "dias": null,
+    "noches": null,
+    "duracion": "A elección",
+    "salidas": "Fecha a elección"
   },
   "ingleses-aereo": {
     "nombre": "Ingleses Aéreo",
@@ -501,7 +623,11 @@
       }
     ],
     "cargos": [],
-    "fechas": []
+    "fechas": [],
+    "dias": 8,
+    "noches": 7,
+    "duracion": null,
+    "salidas": "Salidas todo el año"
   },
   "bombinhas-aereo": {
     "nombre": "Bombinhas Aéreo",
@@ -524,7 +650,11 @@
       }
     ],
     "cargos": [],
-    "fechas": []
+    "fechas": [],
+    "dias": 8,
+    "noches": 7,
+    "duracion": null,
+    "salidas": "Salidas todo el año"
   },
   "bombinhas-bus": {
     "nombre": "Bombinhas",
@@ -536,7 +666,11 @@
     "cargos": [],
     "fechas": [
       "4, 11, 18 y 25 de abril"
-    ]
+    ],
+    "dias": 10,
+    "noches": 7,
+    "duracion": null,
+    "salidas": ""
   },
   "bombas-bus": {
     "nombre": "Bombas",
@@ -546,17 +680,25 @@
     "precio": 699,
     "tarifas": [],
     "cargos": [],
-    "fechas": []
+    "fechas": [],
+    "dias": 10,
+    "noches": 7,
+    "duracion": null,
+    "salidas": "Salidas todo el año"
   },
   "camboriu-aereo": {
     "nombre": "Camboriú Aéreo",
     "categoria": "Sur de Brasil",
     "moneda": "USD",
     "desde": false,
-    "precio": null,
+    "precio": 0,
     "tarifas": [],
     "cargos": [],
-    "fechas": []
+    "fechas": [],
+    "dias": 8,
+    "noches": 7,
+    "duracion": null,
+    "salidas": "Salidas: enero a marzo"
   },
   "canasvieiras-bus": {
     "nombre": "Canasvieiras en Bus",
@@ -567,43 +709,63 @@
     "tarifas": [
       {
         "texto": "5 y 12 de diciembre de 2026",
-        "monto": 649
+        "monto": 649,
+        "editable": "5 y 12 de diciembre de 2026",
+        "prefijo": ""
       },
       {
         "texto": "19 de diciembre de 2026",
-        "monto": 749
+        "monto": 749,
+        "editable": "19 de diciembre de 2026",
+        "prefijo": ""
       },
       {
         "texto": "Enero 2027: del 2 al 24",
-        "monto": 799
+        "monto": 799,
+        "editable": "del 2 al 24",
+        "prefijo": "Enero 2027"
       },
       {
         "texto": "Enero 2027: 27, 30 y 31",
-        "monto": 749
+        "monto": 749,
+        "editable": "27, 30 y 31",
+        "prefijo": "Enero 2027"
       },
       {
         "texto": "Febrero 2027: del 3 al 14",
-        "monto": 749
+        "monto": 749,
+        "editable": "del 3 al 14",
+        "prefijo": "Febrero 2027"
       },
       {
         "texto": "Febrero 2027: 17, 20 y 21",
-        "monto": 699
+        "monto": 699,
+        "editable": "17, 20 y 21",
+        "prefijo": "Febrero 2027"
       },
       {
         "texto": "Febrero 2027: 24, 27 y 28",
-        "monto": 649
+        "monto": 649,
+        "editable": "24, 27 y 28",
+        "prefijo": "Febrero 2027"
       },
       {
         "texto": "Marzo 2027: 3, 6, 7 y 10",
-        "monto": 649
+        "monto": 649,
+        "editable": "3, 6, 7 y 10",
+        "prefijo": "Marzo 2027"
       },
       {
         "texto": "Marzo 2027: del 13 al 28",
-        "monto": 599
+        "monto": 599,
+        "editable": "del 13 al 28",
+        "prefijo": "Marzo 2027"
       },
       {
         "texto": "Abril 2027: 3, 10, 17 y 24",
-        "monto": 549
+        "monto": 549,
+        "editable": "3, 10, 17 y 24",
+        "prefijo": "Abril 2027"
       }
     ],
     "cargos": [
@@ -612,7 +774,11 @@
         "monto": 125
       }
     ],
-    "fechas": []
+    "fechas": [],
+    "dias": 10,
+    "noches": 7,
+    "duracion": null,
+    "salidas": "Temporada 2026 / 2027"
   },
   "cataratas-del-iguazu-bus": {
     "nombre": "Cataratas del Iguazú en Bus",
@@ -622,6 +788,10 @@
     "precio": 399900,
     "tarifas": [],
     "cargos": [],
-    "fechas": []
+    "fechas": [],
+    "dias": 7,
+    "noches": 4,
+    "duracion": null,
+    "salidas": "17 fechas: marzo a junio"
   }
 }
