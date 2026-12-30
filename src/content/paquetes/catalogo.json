@@ -1,0 +1,627 @@
+{
+  "africa-todo-incluido": {
+    "nombre": "África Todo Incluido",
+    "categoria": "Internacionales",
+    "moneda": "USD",
+    "desde": false,
+    "precio": 8035,
+    "tarifas": [],
+    "cargos": [
+      {
+        "texto": "Tasas, impuestos, propinas y transfer",
+        "monto": 2610
+      },
+      {
+        "texto": "Gastos administrativos (base doble)",
+        "monto": 290
+      },
+      {
+        "texto": "Adicional tarifa single",
+        "monto": 2535
+      },
+      {
+        "texto": "Gastos administrativos (base single)",
+        "monto": 359
+      }
+    ],
+    "fechas": [
+      "6 de julio"
+    ]
+  },
+  "bariloche-bus": {
+    "nombre": "Bariloche en Bus",
+    "categoria": "Nacionales",
+    "moneda": "$",
+    "desde": false,
+    "precio": 429000,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": [
+      "10 de marzo",
+      "23 de marzo",
+      "4 de abril",
+      "9 de abril"
+    ]
+  },
+  "camboriu-bus": {
+    "nombre": "Camboriú en Bus",
+    "categoria": "Sur de Brasil",
+    "moneda": "USD",
+    "desde": false,
+    "precio": 449,
+    "tarifas": [
+      {
+        "texto": "19 de diciembre de 2026",
+        "monto": 599
+      },
+      {
+        "texto": "Enero 2027: del 2 al 23",
+        "monto": 649
+      },
+      {
+        "texto": "Enero 2027: 26 y 30",
+        "monto": 599
+      },
+      {
+        "texto": "Febrero 2027: del 2 al 20",
+        "monto": 599
+      },
+      {
+        "texto": "Febrero 2027: 23 y 27",
+        "monto": 549
+      },
+      {
+        "texto": "Marzo 2027: 2, 6 y 9",
+        "monto": 549
+      },
+      {
+        "texto": "Marzo 2027: del 13 al 30",
+        "monto": 499
+      },
+      {
+        "texto": "Abril 2027: 3, 10, 17 y 24",
+        "monto": 449
+      }
+    ],
+    "cargos": [
+      {
+        "texto": "Butaca cama y comidas en ruta",
+        "monto": 125
+      }
+    ],
+    "fechas": []
+  },
+  "canasvieiras-aereo": {
+    "nombre": "Canasvieiras Aéreo",
+    "categoria": "Sur de Brasil",
+    "moneda": "USD",
+    "desde": false,
+    "precio": null,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": []
+  },
+  "cataratas-del-iguazu-aereo": {
+    "nombre": "Cataratas del Iguazú Aéreo",
+    "categoria": "Nacionales",
+    "moneda": "$",
+    "desde": false,
+    "precio": 840000,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": []
+  },
+  "crucero-fiordos-glaciares-chilenos": {
+    "nombre": "Crucero por Fiordos y Glaciares Chilenos",
+    "categoria": "Internacionales",
+    "moneda": "USD",
+    "desde": false,
+    "precio": 3790,
+    "tarifas": [],
+    "cargos": [
+      {
+        "texto": "Tasas, impuestos, propinas y transfer",
+        "monto": 1990
+      },
+      {
+        "texto": "Gastos administrativos",
+        "monto": 210
+      },
+      {
+        "texto": "Adicional tarifa single",
+        "monto": 2660
+      }
+    ],
+    "fechas": [
+      "10 de abril"
+    ]
+  },
+  "esencias-centroeuropeas": {
+    "nombre": "Esencias Centroeuropeas",
+    "categoria": "Internacionales",
+    "moneda": "USD",
+    "desde": false,
+    "precio": 4980,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": [
+      "16 de junio"
+    ]
+  },
+  "estados-unidos-costa-a-costa": {
+    "nombre": "Estados Unidos de Costa a Costa",
+    "categoria": "Internacionales",
+    "moneda": "USD",
+    "desde": false,
+    "precio": 9660,
+    "tarifas": [],
+    "cargos": [
+      {
+        "texto": "Tasas, impuestos, propinas y transfer",
+        "monto": 3235
+      },
+      {
+        "texto": "Gastos administrativos (base doble)",
+        "monto": 350
+      },
+      {
+        "texto": "Adicional tarifa single",
+        "monto": 3620
+      },
+      {
+        "texto": "Gastos administrativos (base single)",
+        "monto": 450
+      }
+    ],
+    "fechas": [
+      "29 de abril"
+    ]
+  },
+  "europa-al-maximo-londres-madrid": {
+    "nombre": "Europa al Máximo, de Londres a Madrid",
+    "categoria": "Internacionales",
+    "moneda": "USD",
+    "desde": false,
+    "precio": 5112,
+    "tarifas": [
+      {
+        "texto": "Primera salida",
+        "monto": 5112
+      },
+      {
+        "texto": "Segunda salida",
+        "monto": 5175
+      }
+    ],
+    "cargos": [],
+    "fechas": [
+      "16 de mayo",
+      "19 de septiembre"
+    ]
+  },
+  "europa-clasica-costa-amalfitana-toscana": {
+    "nombre": "Europa Clásica, con Costa Amalfitana y la Toscana",
+    "categoria": "Internacionales",
+    "moneda": "USD",
+    "desde": false,
+    "precio": 9525,
+    "tarifas": [],
+    "cargos": [
+      {
+        "texto": "Tasas, impuestos, propinas y transfer",
+        "monto": 3390
+      },
+      {
+        "texto": "Gastos administrativos (base doble)",
+        "monto": 348
+      },
+      {
+        "texto": "Adicional tarifa single",
+        "monto": 2685
+      },
+      {
+        "texto": "Gastos administrativos (base single)",
+        "monto": 420
+      }
+    ],
+    "fechas": [
+      "12 de octubre"
+    ]
+  },
+  "gramado-y-canela-con-torres-bus": {
+    "nombre": "Gramado y Canela con Torres",
+    "categoria": "Internacionales",
+    "moneda": "USD",
+    "desde": false,
+    "precio": 670,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": [
+      "30 de marzo"
+    ]
+  },
+  "neuquen-y-caviahue": {
+    "nombre": "Neuquén y Caviahue",
+    "categoria": "Nacionales",
+    "moneda": "$",
+    "desde": false,
+    "precio": 990000,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": [
+      "1 de abril"
+    ]
+  },
+  "salta-humahuaca-cafayate": {
+    "nombre": "Salta, Humahuaca y Cafayate",
+    "categoria": "Nacionales",
+    "moneda": "$",
+    "desde": false,
+    "precio": 1510000,
+    "tarifas": [],
+    "cargos": [
+      {
+        "texto": "Gastos administrativos e impuestos",
+        "monto": 240000
+      },
+      {
+        "texto": "Adicional tarifa single",
+        "monto": 335000
+      }
+    ],
+    "fechas": [
+      "3 de julio"
+    ]
+  },
+  "san-juan-bajo-las-estrellas-bus": {
+    "nombre": "San Juan Bajo las Estrellas",
+    "categoria": "Nacionales",
+    "moneda": "$",
+    "desde": false,
+    "precio": 1869000,
+    "tarifas": [],
+    "cargos": [
+      {
+        "texto": "Gastos administrativos e impuestos",
+        "monto": 279000
+      },
+      {
+        "texto": "Adicional tarifa single",
+        "monto": 481000
+      }
+    ],
+    "fechas": [
+      "16 de abril"
+    ]
+  },
+  "san-juan-bajo-las-estrellas-aereo": {
+    "nombre": "San Juan Bajo las Estrellas Aéreo",
+    "categoria": "Nacionales",
+    "moneda": "$",
+    "desde": false,
+    "precio": 1869000,
+    "tarifas": [],
+    "cargos": [
+      {
+        "texto": "Gastos administrativos e impuestos",
+        "monto": 279000
+      },
+      {
+        "texto": "Adicional tarifa single",
+        "monto": 481000
+      }
+    ],
+    "fechas": [
+      "16 de abril"
+    ]
+  },
+  "talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-bus": {
+    "nombre": "Talampaya con Luna Llena, Laguna Brava y Valle de la Luna",
+    "categoria": "Nacionales",
+    "moneda": "$",
+    "desde": false,
+    "precio": 1625000,
+    "tarifas": [],
+    "cargos": [
+      {
+        "texto": "Gastos administrativos e impuestos",
+        "monto": 250000
+      },
+      {
+        "texto": "Adicional tarifa single",
+        "monto": 292000
+      }
+    ],
+    "fechas": [
+      "29 de abril"
+    ]
+  },
+  "talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-aereo": {
+    "nombre": "Talampaya con Luna Llena, Laguna Brava y Valle de la Luna Aéreo",
+    "categoria": "Nacionales",
+    "moneda": "$",
+    "desde": false,
+    "precio": 1625000,
+    "tarifas": [],
+    "cargos": [
+      {
+        "texto": "Gastos administrativos e impuestos",
+        "monto": 250000
+      },
+      {
+        "texto": "Adicional tarifa single",
+        "monto": 292000
+      }
+    ],
+    "fechas": [
+      "29 de abril"
+    ]
+  },
+  "ushuaia-y-calafate": {
+    "nombre": "Ushuaia y Calafate",
+    "categoria": "Nacionales",
+    "moneda": "$",
+    "desde": false,
+    "precio": 1375000,
+    "tarifas": [
+      {
+        "texto": "Enero",
+        "monto": 1470000
+      },
+      {
+        "texto": "Febrero",
+        "monto": 1550000
+      },
+      {
+        "texto": "Marzo",
+        "monto": 1375000
+      }
+    ],
+    "cargos": [],
+    "fechas": []
+  },
+  "nueva-york-y-miami": {
+    "nombre": "Nueva York y Miami",
+    "categoria": "Internacionales",
+    "moneda": "USD",
+    "desde": false,
+    "precio": 4988,
+    "tarifas": [],
+    "cargos": [
+      {
+        "texto": "Tasas, impuestos, propinas y transfer",
+        "monto": 1617
+      },
+      {
+        "texto": "Gastos administrativos (base doble)",
+        "monto": 181
+      },
+      {
+        "texto": "Adicional tarifa single",
+        "monto": 1581
+      },
+      {
+        "texto": "Gastos administrativos (base single)",
+        "monto": 225
+      }
+    ],
+    "fechas": [
+      "21 de julio"
+    ]
+  },
+  "egipto-dubai-crucero-nilo": {
+    "nombre": "Egipto y Dubái con Crucero en el Nilo",
+    "categoria": "Internacionales",
+    "moneda": "USD",
+    "desde": false,
+    "precio": null,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": []
+  },
+  "rio-de-janeiro": {
+    "nombre": "Río de Janeiro",
+    "categoria": "Internacionales",
+    "moneda": "USD",
+    "desde": false,
+    "precio": 1326,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": [
+      "29 de marzo"
+    ]
+  },
+  "peru-aereo": {
+    "nombre": "Perú",
+    "categoria": "Internacionales",
+    "moneda": "USD",
+    "desde": false,
+    "precio": 1391,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": [
+      "13 de abril"
+    ]
+  },
+  "peru-y-bolivia-bus": {
+    "nombre": "Perú y Bolivia",
+    "categoria": "Internacionales",
+    "moneda": "USD",
+    "desde": false,
+    "precio": 1699,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": [
+      "12 de abril",
+      "3 de mayo",
+      "16 de agosto",
+      "6 de septiembre",
+      "4 de octubre",
+      "8 de noviembre"
+    ]
+  },
+  "quatro-ilhas": {
+    "nombre": "Quatro Ilhas",
+    "categoria": "Sur de Brasil",
+    "moneda": "USD",
+    "desde": false,
+    "precio": 299,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": []
+  },
+  "disney-a-medida": {
+    "nombre": "Disney a Medida",
+    "categoria": "Internacionales",
+    "moneda": "USD",
+    "desde": false,
+    "precio": null,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": []
+  },
+  "ingleses-aereo": {
+    "nombre": "Ingleses Aéreo",
+    "categoria": "Sur de Brasil",
+    "moneda": "USD",
+    "desde": true,
+    "precio": 1315,
+    "tarifas": [
+      {
+        "texto": "Enero",
+        "monto": 1575
+      },
+      {
+        "texto": "Febrero",
+        "monto": 1470
+      },
+      {
+        "texto": "Marzo",
+        "monto": 1315
+      }
+    ],
+    "cargos": [],
+    "fechas": []
+  },
+  "bombinhas-aereo": {
+    "nombre": "Bombinhas Aéreo",
+    "categoria": "Sur de Brasil",
+    "moneda": "USD",
+    "desde": true,
+    "precio": 1045,
+    "tarifas": [
+      {
+        "texto": "Enero",
+        "monto": 1420
+      },
+      {
+        "texto": "Febrero",
+        "monto": 1240
+      },
+      {
+        "texto": "Marzo",
+        "monto": 1045
+      }
+    ],
+    "cargos": [],
+    "fechas": []
+  },
+  "bombinhas-bus": {
+    "nombre": "Bombinhas",
+    "categoria": "Sur de Brasil",
+    "moneda": "USD",
+    "desde": false,
+    "precio": 749,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": [
+      "4, 11, 18 y 25 de abril"
+    ]
+  },
+  "bombas-bus": {
+    "nombre": "Bombas",
+    "categoria": "Sur de Brasil",
+    "moneda": "USD",
+    "desde": false,
+    "precio": 699,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": []
+  },
+  "camboriu-aereo": {
+    "nombre": "Camboriú Aéreo",
+    "categoria": "Sur de Brasil",
+    "moneda": "USD",
+    "desde": false,
+    "precio": null,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": []
+  },
+  "canasvieiras-bus": {
+    "nombre": "Canasvieiras en Bus",
+    "categoria": "Sur de Brasil",
+    "moneda": "USD",
+    "desde": true,
+    "precio": 549,
+    "tarifas": [
+      {
+        "texto": "5 y 12 de diciembre de 2026",
+        "monto": 649
+      },
+      {
+        "texto": "19 de diciembre de 2026",
+        "monto": 749
+      },
+      {
+        "texto": "Enero 2027: del 2 al 24",
+        "monto": 799
+      },
+      {
+        "texto": "Enero 2027: 27, 30 y 31",
+        "monto": 749
+      },
+      {
+        "texto": "Febrero 2027: del 3 al 14",
+        "monto": 749
+      },
+      {
+        "texto": "Febrero 2027: 17, 20 y 21",
+        "monto": 699
+      },
+      {
+        "texto": "Febrero 2027: 24, 27 y 28",
+        "monto": 649
+      },
+      {
+        "texto": "Marzo 2027: 3, 6, 7 y 10",
+        "monto": 649
+      },
+      {
+        "texto": "Marzo 2027: del 13 al 28",
+        "monto": 599
+      },
+      {
+        "texto": "Abril 2027: 3, 10, 17 y 24",
+        "monto": 549
+      }
+    ],
+    "cargos": [
+      {
+        "texto": "Butaca cama y comidas en ruta",
+        "monto": 125
+      }
+    ],
+    "fechas": []
+  },
+  "cataratas-del-iguazu-bus": {
+    "nombre": "Cataratas del Iguazú en Bus",
+    "categoria": "Nacionales",
+    "moneda": "$",
+    "desde": false,
+    "precio": 399900,
+    "tarifas": [],
+    "cargos": [],
+    "fechas": []
+  }
+}

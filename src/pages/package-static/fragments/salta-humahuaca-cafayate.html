@@ -14,7 +14,7 @@
               </span>
               <span class="badge-pill">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                Salida: 3 de Julio
+                Salida: {{salta-humahuaca-cafayate.F1}}
               </span>
               <span class="badge-pill">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
@@ -267,11 +267,11 @@
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-                  <span>Gastos administrativos e impuestos ($240.000 por pasajero).</span>
+                  <span>Gastos administrativos e impuestos (${{salta-humahuaca-cafayate.c1}} por pasajero).</span>
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-                  <span>Adicional tarifa single ($335.000, solo si viajás sin acompañante).</span>
+                  <span>Adicional tarifa single (${{salta-humahuaca-cafayate.c2}}, solo si viajás sin acompañante).</span>
                 </li>
               </ul>
             </div>
@@ -321,13 +321,13 @@
             <details class="faq-item">
               <summary>¿Qué incluye el precio publicado?</summary>
               <div class="faq-content">
-                El precio de $1.510.000 por persona incluye traslados IN/OUT, alojamiento, excursiones, pensión completa, asistencia al viajero y coordinación permanente. Los aéreos, los gastos administrativos e impuestos ($240.000) y el adicional de tarifa single ($335.000, si corresponde) se abonan aparte.
+                El precio de ${{salta-humahuaca-cafayate.precio}} por persona incluye traslados IN/OUT, alojamiento, excursiones, pensión completa, asistencia al viajero y coordinación permanente. Los aéreos, los gastos administrativos e impuestos (${{salta-humahuaca-cafayate.c1}}) y el adicional de tarifa single (${{salta-humahuaca-cafayate.c2}}, si corresponde) se abonan aparte.
               </div>
             </details>
             <details class="faq-item">
               <summary>¿Qué pasa si viajo solo o sola?</summary>
               <div class="faq-content">
-                Se aplica un adicional de tarifa single de $335.000. Escribinos por WhatsApp para coordinar los detalles según disponibilidad.
+                Se aplica un adicional de tarifa single de ${{salta-humahuaca-cafayate.c2}}. Escribinos por WhatsApp para coordinar los detalles según disponibilidad.
               </div>
             </details>
             <details class="faq-item">
@@ -359,7 +359,7 @@
         <div class="book-pricing-box">
           <div class="book-price-label">Tarifa por persona</div>
           <div class="book-price-amount">
-            <span>$1.510.000</span>
+            <span>${{salta-humahuaca-cafayate.precio}}</span>
           </div>
         </div>
 
@@ -371,7 +371,7 @@
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
-            <span>Salida fija: <strong>3 de Julio</strong></span>
+            <span>Salida fija: <strong>{{salta-humahuaca-cafayate.F1}}</strong></span>
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
@@ -399,7 +399,7 @@
         <!-- Calculadora dinámica en tiempo real -->
         <div class="price-calculator">
           <span class="price-calc-label">Total estimado (<span id="calc-qty-txt">2 pasajeros</span>):</span>
-          <span class="price-calc-val" id="calc-total-val">$3.020.000</span>
+          <span class="price-calc-val" id="calc-total-val">${{salta-humahuaca-cafayate.x2}}</span>
         </div>
 
         <!-- Desglose de impuestos -->
@@ -407,8 +407,8 @@
           <summary class="tax-summary">Ver desglose de impuestos y adicionales</summary>
           <div class="tax-details">
             • Aéreos: se abonan aparte, según disponibilidad.<br>
-            • Gastos administrativos e impuestos: <b>$240.000</b> por persona.<br>
-            • Adicional tarifa single: <b>$335.000</b> (solo si viajás sin acompañante).
+            • Gastos administrativos e impuestos: <b>${{salta-humahuaca-cafayate.c1}}</b> por persona.<br>
+            • Adicional tarifa single: <b>${{salta-humahuaca-cafayate.c2}}</b> (solo si viajás sin acompañante).
           </div>
         </details>
 
@@ -467,10 +467,10 @@
             </div>
             <div class="rec-card-body">
               <h3>San Juan Bajo las Estrellas Aéreo</h3>
-              <p class="rec-card-meta">6 días · Salida 16 de abril</p>
+              <p class="rec-card-meta">6 días · Salida {{san-juan-bajo-las-estrellas-aereo.f1}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">Astroturismo en Pampa del Leoncito y el Circuito del Sol, con conectividad aérea.</p>
               <div class="rec-card-foot">
-                <span class="rec-card-price">$1.869.000</span>
+                <span class="rec-card-price">${{san-juan-bajo-las-estrellas-aereo.precio}}</span>
                 <a class="btn btn-outline" href="/paquetes/san-juan-bajo-las-estrellas-aereo">Ver detalle</a>
               </div>
             </div>
@@ -484,10 +484,10 @@
             </div>
             <div class="rec-card-body">
               <h3>Talampaya con Luna Llena, Laguna Brava y Valle de la Luna Aéreo</h3>
-              <p class="rec-card-meta">5 días · Salida 29 de abril</p>
+              <p class="rec-card-meta">5 días · Salida {{talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-aereo.f1}}</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">Valle de la Luna, Talampaya bajo la luna llena y Laguna Brava, con conectividad aérea.</p>
               <div class="rec-card-foot">
-                <span class="rec-card-price">$1.625.000</span>
+                <span class="rec-card-price">${{talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-aereo.precio}}</span>
                 <a class="btn btn-outline" href="/paquetes/talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-aereo">Ver detalle</a>
               </div>
             </div>
@@ -504,7 +504,7 @@
               <p class="rec-card-meta">4 o 5 días · Salidas de enero a junio</p>
               <p style="font-size:0.88rem; color:var(--ink-soft); margin-bottom:1rem;">Escapada a Puerto Iguazú con vuelo de Aerolíneas, hotel y excursiones a las Cataratas.</p>
               <div class="rec-card-foot">
-                <span class="rec-card-price">$840.000</span>
+                <span class="rec-card-price">${{cataratas-del-iguazu-aereo.precio}}</span>
                 <a class="btn btn-outline" href="/paquetes/cataratas-del-iguazu-aereo">Ver detalle</a>
               </div>
             </div>
@@ -519,7 +519,7 @@
     <div class="mobile-bar-inner">
       <div class="mobile-bar-price">
         <span class="label">Precio por persona</span>
-        <span class="val">$1.510.000</span>
+        <span class="val">${{salta-humahuaca-cafayate.precio}}</span>
       </div>
       <a class="btn btn-wa" id="mobile-cta-btn" href="https://wa.me/543564651568?text=Hola%20CheTour!%20Quiero%20consultar%20por%20el%20viaje%20a%20Salta,%20Humahuaca%20y%20Cafayate." target="_blank" rel="noopener">
         <svg viewBox="0 0 360 362"><path fill-rule="evenodd" clip-rule="evenodd" d="M307.546 52.566C273.709 18.684 228.706.017 180.756 0 81.951 0 1.538 80.404 1.504 179.235c-.017 31.594 8.242 62.432 23.928 89.609L0 361.736l95.024-24.925c26.179 14.285 55.659 21.805 85.655 21.814h.077c98.788 0 179.21-80.413 179.244-179.244.017-47.898-18.608-92.926-52.454-126.807v-.008Zm-126.79 275.788h-.06c-26.73-.008-52.952-7.194-75.831-20.765l-5.44-3.231-56.391 14.791 15.05-54.981-3.542-5.638c-14.912-23.721-22.793-51.139-22.776-79.286.035-82.14 66.867-148.973 149.051-148.973 39.793.017 77.198 15.53 105.328 43.695 28.131 28.157 43.61 65.596 43.593 105.398-.035 82.149-66.867 148.982-148.982 148.982v.008Zm81.719-111.577c-4.478-2.243-26.497-13.073-30.606-14.568-4.108-1.496-7.09-2.243-10.073 2.243-2.982 4.487-11.568 14.577-14.181 17.559-2.613 2.991-5.226 3.361-9.704 1.117-4.477-2.243-18.908-6.97-36.02-22.226-13.313-11.878-22.304-26.54-24.916-31.027-2.613-4.486-.275-6.91 1.959-9.136 2.011-2.011 4.478-5.234 6.721-7.847 2.244-2.613 2.983-4.486 4.478-7.469 1.496-2.991.748-5.603-.369-7.847-1.118-2.243-10.073-24.289-13.812-33.253-3.636-8.732-7.331-7.546-10.073-7.692-2.613-.13-5.595-.155-8.586-.155-2.991 0-7.839 1.118-11.947 5.604-4.108 4.486-15.677 15.324-15.677 37.361s16.047 43.344 18.29 46.335c2.243 2.991 31.585 48.225 76.51 67.632 10.684 4.615 19.029 7.374 25.535 9.437 10.727 3.412 20.49 2.931 28.208 1.779 8.604-1.289 26.498-10.838 30.228-21.298 3.73-10.46 3.73-19.433 2.613-21.298-1.117-1.865-4.108-2.991-8.586-5.234l.008-.017Z"/></svg>

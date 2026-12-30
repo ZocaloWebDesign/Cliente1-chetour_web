@@ -1,6 +1,7 @@
-// Precios y fechas de los paquetes: se editan en el .json de cada uno y de acá
-// salen todos los textos (tarjetas, ficha, calculadora y SEO).
+// Precios y fechas de los paquetes: Bariloche Aéreo en su .json y el resto en
+// catalogo.json. De acá salen tarjetas, fichas, calculadora y SEO.
 import barilocheAereo from './bariloche-aereo.json'
+import catalogo from './catalogo.json'
 
 type Salida = { dia: number; mes: number; precio: number }
 
@@ -70,13 +71,63 @@ function resumir({ duracion, salidas, salidasAnunciadas }: Paquete) {
 
 export const bariloche = resumir(barilocheAereo)
 
-const DATOS: Record<string, Record<string, string | number>> = { bariloche }
+type Fila = { texto: string; monto: number }
+type Entrada = { moneda: string; desde: boolean; precio: number | null; tarifas: Fila[]; cargos: Fila[]; fechas: string[]; oculto?: boolean }
 
-/** Reemplaza las marcas {{paquete.campo}} de las fichas HTML. */
+const CATALOGO = catalogo as Record<string, Entrada>
+const numero = (n: number) => n.toLocaleString('es-AR')
+
+function entrada(slug: string) {
+  const p = CATALOGO[slug]
+  if (!p) throw new Error(`Paquete desconocido: ${slug}`)
+  return p
+}
+
+/** Con tabla de tarifas, el precio publicado es la menor: nunca se contradicen. */
+export function precioDe(slug: string): number {
+  const p = entrada(slug)
+  const precio = p.tarifas.length ? Math.min(...p.tarifas.map((t) => t.monto)) : p.precio
+  if (precio === null) throw new Error(`El paquete ${slug} no tiene precio`)
+  return precio
+}
+
+export function precioTexto(slug: string) {
+  const p = entrada(slug)
+  return `${p.desde ? 'Desde ' : ''}${p.moneda === '$' ? '$' : 'USD '}${numero(precioDe(slug))}`
+}
+
+export function estaOculto(slug: string): boolean {
+  if (slug === 'bariloche-aereo') return (barilocheAereo as { oculto?: boolean }).oculto === true
+  return CATALOGO[slug]?.oculto === true
+}
+
+function valor(slug: string, campo: string): string | undefined {
+  if (slug === 'bariloche') return (bariloche as Record<string, string | number>)[campo]?.toString()
+  const p = CATALOGO[slug]
+  if (!p) return undefined
+  if (campo === 'precio') return numero(precioDe(slug))
+  if (campo === 'x2') return numero(precioDe(slug) * 2)
+  if (campo === 'maximo') return p.tarifas.length ? numero(Math.max(...p.tarifas.map((t) => t.monto))) : undefined
+  const [, tipo, n] = campo.match(/^([tcfF])(\d+)$/) ?? []
+  const i = Number(n) - 1
+  if (tipo === 't') return p.tarifas[i] && numero(p.tarifas[i].monto)
+  if (tipo === 'c') return p.cargos[i] && numero(p.cargos[i].monto)
+  // f1 = "6 de julio"; F1 = "6 de Julio"
+  if (tipo === 'f') return p.fechas[i]
+  if (tipo === 'F') return p.fechas[i]?.replace(/de (\p{L})/u, (_, l: string) => `de ${l.toUpperCase()}`)
+  return undefined
+}
+
+/** Saca las recomendaciones de paquetes ocultos y reemplaza las marcas {{paquete.campo}}. */
 export function rellenar(html: string) {
-  return html.replace(/\{\{(\w+)\.(\w+)\}\}/g, (marca, paquete, campo) => {
-    const valor = DATOS[paquete]?.[campo]
-    if (valor === undefined) throw new Error(`Marca desconocida en una ficha: ${marca}`)
-    return String(valor)
-  })
+  return html
+    .replace(/<article class="rec-card[\s\S]*?<\/article>/g, (tarjeta) => {
+      const slug = tarjeta.match(/href="\/paquetes\/([a-z0-9-]+)/)?.[1]
+      return slug && estaOculto(slug) ? '' : tarjeta
+    })
+    .replace(/\{\{([\w-]+)\.(\w+)\}\}/g, (marca, slug, campo) => {
+      const v = valor(slug, campo)
+      if (v === undefined) throw new Error(`Marca desconocida en una ficha: ${marca}`)
+      return v
+    })
 }

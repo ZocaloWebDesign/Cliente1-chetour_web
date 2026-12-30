@@ -24,6 +24,7 @@ import { Footer } from '@/components/Footer'
 import { WhatsappButton } from '@/components/WhatsappButton'
 import { Badge } from '@/components/ui'
 import { packageStaticPages } from '@/pages/package-static/manifest'
+import { estaOculto } from '@/content/paquetes'
 import { PackageStaticPage } from '@/pages/package-static/PackageStaticPage'
 
 const SIGNATURE_ICONS: Record<SignatureIconName, typeof Calendar> = {
@@ -79,7 +80,7 @@ export function PackageDetail() {
   // Las fichas "ported" desde /paquetes (ver src/pages/package-static/) traen
   // su propio diseño completo — tienen prioridad sobre el template genérico
   // de abajo, que solo se usa para paquetes cargados directamente en data.ts.
-  if (slug && packageStaticPages[slug]) {
+  if (slug && packageStaticPages[slug] && !estaOculto(slug)) {
     return <PackageStaticPage key={slug} slug={slug} />
   }
 

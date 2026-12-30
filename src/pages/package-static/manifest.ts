@@ -3,7 +3,7 @@
 // necesita para la calculadora de precio, el lightbox y "compartir viaje".
 // Volver a generar con: node scripts/build-static-package-pages.mjs
 
-import { bariloche } from '@/content/paquetes'
+import { bariloche, precioDe, rellenar } from '@/content/paquetes'
 
 export type PackageStaticPhoto = { src: string; caption: string }
 
@@ -25,11 +25,11 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'africa-todo-incluido': {
     "slug": "africa-todo-incluido",
     "title": "África Todo Incluido — Safari en Tanzania y Zanzíbar | CheTour Viajes",
-    "description": "África Todo Incluido: 16 días, salida 6 de julio. Safari por Tarangire, Serengeti y el Cráter de Ngorongoro, Santuario Serval y cierre All Inclusive en Zanzíbar. Todo incluido — aéreos, traslados, alojamiento, excursiones y pensión completa. USD 8.035 por persona en base doble.",
-    "price": 8035,
+    "description": rellenar("África Todo Incluido: 16 días, salida {{africa-todo-incluido.f1}}. Safari por Tarangire, Serengeti y el Cráter de Ngorongoro, Santuario Serval y cierre All Inclusive en Zanzíbar. Todo incluido — aéreos, traslados, alojamiento, excursiones y pensión completa. USD {{africa-todo-incluido.precio}} por persona en base doble."),
+    "price": precioDe('africa-todo-incluido'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
-    "waLabel": "África Todo Incluido (Salida 6 de julio)",
+    "waLabel": rellenar("África Todo Incluido (Salida {{africa-todo-incluido.f1}})"),
     "shareText": "¡Mirá este viaje África Todo Incluido (safari + Zanzíbar) con CheTour Viajes!",
     "shareTitle": "África Todo Incluido — CheTour Viajes",
     "photos": [
@@ -50,8 +50,8 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'bariloche-bus': {
     "slug": "bariloche-bus",
     "title": "Bariloche en Bus — 7 días, 4 fechas | CheTour Viajes",
-    "description": "Bariloche en Bus: viaje en bus mix de 7 días, con alojamiento en hotel Cambria, desayuno y cena incluidos, y asistencia médica. 4 fechas fijas: 10 y 23 de marzo, 4 y 9 de abril. $429.000 por persona en base doble.",
-    "price": 429000,
+    "description": rellenar("Bariloche en Bus: viaje en bus mix de 7 días, con alojamiento en hotel Cambria, desayuno y cena incluidos, y asistencia médica. 4 fechas fijas: 10 y 23 de marzo, 4 y 9 de abril. ${{bariloche-bus.precio}} por persona en base doble."),
+    "price": precioDe('bariloche-bus'),
     "currencyPrefix": "$",
     "initialQty": 2,
     "waLabel": "Bariloche en Bus",
@@ -100,8 +100,8 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'camboriu-bus': {
     "slug": "camboriu-bus",
     "title": "Camboriú en Bus — 10 días / 7 noches en el sur de Brasil | CheTour Viajes",
-    "description": "Camboriú en Bus: 10 días y 7 noches en Balneário Camboriú, con salidas de diciembre de 2026 a abril de 2027. Bus semicama o cama, alojamiento en Hotel Sagres o Ilha da Madeira, desayuno y cena, coordinador en viaje y Assist Card. Desde USD 449 por persona en base doble.",
-    "price": 449,
+    "description": rellenar("Camboriú en Bus: 10 días y 7 noches en Balneário Camboriú, con salidas de diciembre de 2026 a abril de 2027. Bus semicama o cama, alojamiento en Hotel Sagres o Ilha da Madeira, desayuno y cena, coordinador en viaje y Assist Card. Desde USD {{camboriu-bus.precio}} por persona en base doble."),
+    "price": precioDe('camboriu-bus'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
     "waLabel": "Camboriú en Bus",
@@ -150,8 +150,8 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'cataratas-del-iguazu-aereo': {
     "slug": "cataratas-del-iguazu-aereo",
     "title": "Cataratas del Iguazú Aéreo — Escapada a Puerto Iguazú | CheTour Viajes",
-    "description": "Cataratas del Iguazú Aéreo: escapada de 4 o 5 días a Puerto Iguazú con vuelo de Aerolíneas Argentinas, alojamiento en Cadena Bagú o Complejo Americano, traslados in/out y excursiones a las Cataratas (sin entrada). 11 salidas entre enero y junio. $840.000 por persona en base doble.",
-    "price": 840000,
+    "description": rellenar("Cataratas del Iguazú Aéreo: escapada de 4 o 5 días a Puerto Iguazú con vuelo de Aerolíneas Argentinas, alojamiento en Cadena Bagú o Complejo Americano, traslados in/out y excursiones a las Cataratas (sin entrada). 11 salidas entre enero y junio. ${{cataratas-del-iguazu-aereo.precio}} por persona en base doble."),
+    "price": precioDe('cataratas-del-iguazu-aereo'),
     "currencyPrefix": "$",
     "initialQty": 2,
     "waLabel": "Cataratas del Iguazú Aéreo",
@@ -175,11 +175,11 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'crucero-fiordos-glaciares-chilenos': {
     "slug": "crucero-fiordos-glaciares-chilenos",
     "title": "Crucero por Fiordos y Glaciares Chilenos — Salida Grupal Aérea | CheTour Viajes",
-    "description": "Crucero por los fiordos y glaciares chilenos: salida grupal 10 de abril, conectividad aérea. Travesía marítima de 4 noches entre glaciares (Amalia, El Brujo, Fiordo Calvo, Bernal y Herman) y navegación frente al Glaciar Perito Moreno en El Calafate. Todo incluido.",
-    "price": 3790,
+    "description": rellenar("Crucero por los fiordos y glaciares chilenos: salida grupal {{crucero-fiordos-glaciares-chilenos.f1}}, conectividad aérea. Travesía marítima de 4 noches entre glaciares (Amalia, El Brujo, Fiordo Calvo, Bernal y Herman) y navegación frente al Glaciar Perito Moreno en El Calafate. Todo incluido."),
+    "price": precioDe('crucero-fiordos-glaciares-chilenos'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
-    "waLabel": "el Crucero por Fiordos y Glaciares Chilenos (Salida 10 de abril)",
+    "waLabel": rellenar("el Crucero por Fiordos y Glaciares Chilenos (Salida {{crucero-fiordos-glaciares-chilenos.f1}})"),
     "shareText": "¡Mirá este Crucero por Fiordos y Glaciares Chilenos con CheTour Viajes!",
     "shareTitle": "Crucero por Fiordos y Glaciares Chilenos — CheTour Viajes",
     "photos": [
@@ -200,11 +200,11 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'esencias-centroeuropeas': {
     "slug": "esencias-centroeuropeas",
     "title": "Esencias Centroeuropeas — Circuito de 14 noches | CheTour Viajes",
-    "description": "Esencias Centroeuropeas: circuito de 14 noches por el corazón de Centroeuropa, salida 16 de junio. Vuelos por Air France / KLM vía Ámsterdam, hoteles turista / primera, guía acompañante de habla hispana, excursiones y entradas incluidas según programa y Assist Card 100K. USD 4.980 por persona en base doble.",
-    "price": 4980,
+    "description": rellenar("Esencias Centroeuropeas: circuito de 14 noches por el corazón de Centroeuropa, salida {{esencias-centroeuropeas.f1}}. Vuelos por Air France / KLM vía Ámsterdam, hoteles turista / primera, guía acompañante de habla hispana, excursiones y entradas incluidas según programa y Assist Card 100K. USD {{esencias-centroeuropeas.precio}} por persona en base doble."),
+    "price": precioDe('esencias-centroeuropeas'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
-    "waLabel": "Esencias Centroeuropeas (Salida 16 de junio)",
+    "waLabel": rellenar("Esencias Centroeuropeas (Salida {{esencias-centroeuropeas.f1}})"),
     "shareText": "¡Mirá este circuito Esencias Centroeuropeas con CheTour Viajes!",
     "shareTitle": "Esencias Centroeuropeas — CheTour Viajes",
     "photos": [
@@ -225,11 +225,11 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'estados-unidos-costa-a-costa': {
     "slug": "estados-unidos-costa-a-costa",
     "title": "Estados Unidos de Costa a Costa — 19 días con el Gran Cañón | CheTour Viajes",
-    "description": "Estados Unidos de Costa a Costa: circuito todo incluido de 19 días, salida 29 de abril. San Francisco, Los Ángeles, Las Vegas, el Gran Cañón del Colorado (helicóptero, navegación y Skywalk), Washington D.C., Nueva York y Miami. Aéreos, alojamiento y pensión completa. USD 9.660 por persona en base doble.",
-    "price": 9660,
+    "description": rellenar("Estados Unidos de Costa a Costa: circuito todo incluido de 19 días, salida {{estados-unidos-costa-a-costa.f1}}. San Francisco, Los Ángeles, Las Vegas, el Gran Cañón del Colorado (helicóptero, navegación y Skywalk), Washington D.C., Nueva York y Miami. Aéreos, alojamiento y pensión completa. USD {{estados-unidos-costa-a-costa.precio}} por persona en base doble."),
+    "price": precioDe('estados-unidos-costa-a-costa'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
-    "waLabel": "Estados Unidos de Costa a Costa (Salida 29 de abril)",
+    "waLabel": rellenar("Estados Unidos de Costa a Costa (Salida {{estados-unidos-costa-a-costa.f1}})"),
     "shareText": "¡Mirá este circuito Estados Unidos de Costa a Costa con CheTour Viajes!",
     "shareTitle": "Estados Unidos de Costa a Costa — CheTour Viajes",
     "photos": [
@@ -250,8 +250,8 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'europa-al-maximo-londres-madrid': {
     "slug": "europa-al-maximo-londres-madrid",
     "title": "Europa al Máximo, de Londres a Madrid — 21 días | CheTour Viajes",
-    "description": "Europa al Máximo, de Londres a Madrid: circuito de 21 días y 19 noches por 11 ciudades — Londres, París, los Alpes, Roma, Florencia, Barcelona y Madrid. Salidas 16 de mayo y 19 de septiembre, aéreo desde Córdoba. Desde USD 5.112 por persona en base doble.",
-    "price": 5112,
+    "description": rellenar("Europa al Máximo, de Londres a Madrid: circuito de 21 días y 19 noches por 11 ciudades — Londres, París, los Alpes, Roma, Florencia, Barcelona y Madrid. Salidas {{europa-al-maximo-londres-madrid.f1}} y {{europa-al-maximo-londres-madrid.f2}}, aéreo desde Córdoba. Desde USD {{europa-al-maximo-londres-madrid.precio}} por persona en base doble."),
+    "price": precioDe('europa-al-maximo-londres-madrid'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
     "waLabel": "Europa al Máximo, de Londres a Madrid (21 días)",
@@ -275,11 +275,11 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'europa-clasica-costa-amalfitana-toscana': {
     "slug": "europa-clasica-costa-amalfitana-toscana",
     "title": "Europa Clásica, con Costa Amalfitana y la Toscana — 20 días | CheTour Viajes",
-    "description": "Europa Clásica, con Costa Amalfitana y la Toscana: circuito todo incluido de 20 días, salida 12 de octubre. Madrid, Toledo, Barcelona, Nápoles, Sorrento, Costa Amalfitana, Capri, Roma, la Toscana, Florencia, Venecia (góndola) y París (crucero por el Sena). Hoteles 4★, pensión completa. USD 9.525 por persona en base doble.",
-    "price": 9525,
+    "description": rellenar("Europa Clásica, con Costa Amalfitana y la Toscana: circuito todo incluido de 20 días, salida {{europa-clasica-costa-amalfitana-toscana.f1}}. Madrid, Toledo, Barcelona, Nápoles, Sorrento, Costa Amalfitana, Capri, Roma, la Toscana, Florencia, Venecia (góndola) y París (crucero por el Sena). Hoteles 4★, pensión completa. USD {{europa-clasica-costa-amalfitana-toscana.precio}} por persona en base doble."),
+    "price": precioDe('europa-clasica-costa-amalfitana-toscana'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
-    "waLabel": "Europa Clásica, con Costa Amalfitana y la Toscana (Salida 12 de octubre)",
+    "waLabel": rellenar("Europa Clásica, con Costa Amalfitana y la Toscana (Salida {{europa-clasica-costa-amalfitana-toscana.f1}})"),
     "shareText": "¡Mirá este circuito Europa Clásica, con Costa Amalfitana y la Toscana, de CheTour Viajes!",
     "shareTitle": "Europa Clásica, con Costa Amalfitana y la Toscana — CheTour Viajes",
     "photos": [
@@ -300,11 +300,11 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'gramado-y-canela-con-torres-bus': {
     "slug": "gramado-y-canela-con-torres-bus",
     "title": "Gramado y Canela con Torres — Bus cama, 7 días | CheTour Viajes",
-    "description": "Gramado y Canela con Torres: viaje en bus cama de última generación de 7 días, salida 30 de marzo. Alojamiento y media pensión en Gramado (Hotel Ski Gramado) y Torres (Hotel A Furninha), city tour de Gramado y Canela y visitas a la Fábrica de Chocolate, la Catedral de Pedra y el Parque Caracol. USD 670 por persona en base doble.",
-    "price": 670,
+    "description": rellenar("Gramado y Canela con Torres: viaje en bus cama de última generación de 7 días, salida {{gramado-y-canela-con-torres-bus.f1}}. Alojamiento y media pensión en Gramado (Hotel Ski Gramado) y Torres (Hotel A Furninha), city tour de Gramado y Canela y visitas a la Fábrica de Chocolate, la Catedral de Pedra y el Parque Caracol. USD {{gramado-y-canela-con-torres-bus.precio}} por persona en base doble."),
+    "price": precioDe('gramado-y-canela-con-torres-bus'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
-    "waLabel": "Gramado y Canela con Torres (Salida 30 de marzo)",
+    "waLabel": rellenar("Gramado y Canela con Torres (Salida {{gramado-y-canela-con-torres-bus.f1}})"),
     "shareText": "¡Mirá este viaje a Gramado y Canela con Torres, de CheTour Viajes!",
     "shareTitle": "Gramado y Canela con Torres — CheTour Viajes",
     "photos": [
@@ -325,11 +325,11 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'neuquen-y-caviahue': {
     "slug": "neuquen-y-caviahue",
     "title": "Neuquén y Caviahue — Escapada Aérea con Termas de Copahue | CheTour Viajes",
-    "description": "Neuquén y Caviahue: escapada aérea de 5 días / 4 noches, salida 1 de abril. Vuelo desde Córdoba con Flybondi, alojamiento con desayuno en Caviahue, traslados in/out y excursión con guía a las Termas de Copahue. Asistencia médica incluida. $990.000 por persona en base doble.",
-    "price": 990000,
+    "description": rellenar("Neuquén y Caviahue: escapada aérea de 5 días / 4 noches, salida {{neuquen-y-caviahue.f1}}. Vuelo desde Córdoba con Flybondi, alojamiento con desayuno en Caviahue, traslados in/out y excursión con guía a las Termas de Copahue. Asistencia médica incluida. ${{neuquen-y-caviahue.precio}} por persona en base doble."),
+    "price": precioDe('neuquen-y-caviahue'),
     "currencyPrefix": "$",
     "initialQty": 2,
-    "waLabel": "Neuquén y Caviahue (Salida 1 de abril)",
+    "waLabel": rellenar("Neuquén y Caviahue (Salida {{neuquen-y-caviahue.f1}})"),
     "shareText": "¡Mirá esta escapada a Neuquén y Caviahue con CheTour Viajes!",
     "shareTitle": "Neuquén y Caviahue — CheTour Viajes",
     "photos": [
@@ -350,11 +350,11 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'salta-humahuaca-cafayate': {
     "slug": "salta-humahuaca-cafayate",
     "title": "Salta, Humahuaca y Cafayate — Viaje Grupal Aéreo | CheTour Viajes",
-    "description": "Salta, Humahuaca y Cafayate: 5 días, salida 3 de julio, conectividad aérea. Todo incluido — traslados IN/OUT, alojamiento, excursiones, pensión completa, asistencia al viajero y coordinación permanente.",
-    "price": 1510000,
+    "description": rellenar("Salta, Humahuaca y Cafayate: 5 días, salida {{salta-humahuaca-cafayate.f1}}, conectividad aérea. Todo incluido — traslados IN/OUT, alojamiento, excursiones, pensión completa, asistencia al viajero y coordinación permanente."),
+    "price": precioDe('salta-humahuaca-cafayate'),
     "currencyPrefix": "$",
     "initialQty": 2,
-    "waLabel": "el viaje a Salta, Humahuaca y Cafayate (Salida 3 de julio)",
+    "waLabel": rellenar("el viaje a Salta, Humahuaca y Cafayate (Salida {{salta-humahuaca-cafayate.f1}})"),
     "shareText": "¡Mirá este viaje grupal a Salta, Humahuaca y Cafayate con CheTour Viajes!",
     "shareTitle": "Salta, Humahuaca y Cafayate — CheTour Viajes",
     "photos": [
@@ -375,11 +375,11 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'san-juan-bajo-las-estrellas-bus': {
     "slug": "san-juan-bajo-las-estrellas-bus",
     "title": "San Juan Bajo las Estrellas — Astroturismo en Bus, 7 días | CheTour Viajes",
-    "description": "San Juan Bajo las Estrellas: viaje en bus cama 5★ de 7 días, salida 16 de abril. Astroturismo en Pampa del Leoncito, Parque Nacional El Leoncito, Circuito del Sol (Rodeo y Pismanta), Ruta del Vino y Parque Nacional Sierra de las Quijadas. Todo incluido con pensión completa. $1.869.000 por persona en base doble.",
-    "price": 1869000,
+    "description": rellenar("San Juan Bajo las Estrellas: viaje en bus cama 5★ de 7 días, salida {{san-juan-bajo-las-estrellas-bus.f1}}. Astroturismo en Pampa del Leoncito, Parque Nacional El Leoncito, Circuito del Sol (Rodeo y Pismanta), Ruta del Vino y Parque Nacional Sierra de las Quijadas. Todo incluido con pensión completa. ${{san-juan-bajo-las-estrellas-bus.precio}} por persona en base doble."),
+    "price": precioDe('san-juan-bajo-las-estrellas-bus'),
     "currencyPrefix": "$",
     "initialQty": 2,
-    "waLabel": "San Juan Bajo las Estrellas (Salida 16 de abril)",
+    "waLabel": rellenar("San Juan Bajo las Estrellas (Salida {{san-juan-bajo-las-estrellas-bus.f1}})"),
     "shareText": "¡Mirá este viaje San Juan Bajo las Estrellas con CheTour Viajes!",
     "shareTitle": "San Juan Bajo las Estrellas — CheTour Viajes",
     "photos": [
@@ -396,11 +396,11 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'san-juan-bajo-las-estrellas-aereo': {
     "slug": "san-juan-bajo-las-estrellas-aereo",
     "title": "San Juan Bajo las Estrellas Aéreo — Astroturismo, 6 días | CheTour Viajes",
-    "description": "San Juan Bajo las Estrellas Aéreo: viaje con conectividad aérea de 6 días, salida 16 de abril. Astroturismo en Pampa del Leoncito, Parque Nacional El Leoncito, Circuito del Sol (Rodeo y Pismanta), Ruta del Vino y Parque Nacional Sierra de las Quijadas. Pensión completa incluida. $1.869.000 por persona en base doble + aéreos.",
-    "price": 1869000,
+    "description": rellenar("San Juan Bajo las Estrellas Aéreo: viaje con conectividad aérea de 6 días, salida {{san-juan-bajo-las-estrellas-aereo.f1}}. Astroturismo en Pampa del Leoncito, Parque Nacional El Leoncito, Circuito del Sol (Rodeo y Pismanta), Ruta del Vino y Parque Nacional Sierra de las Quijadas. Pensión completa incluida. ${{san-juan-bajo-las-estrellas-aereo.precio}} por persona en base doble + aéreos."),
+    "price": precioDe('san-juan-bajo-las-estrellas-aereo'),
     "currencyPrefix": "$",
     "initialQty": 2,
-    "waLabel": "San Juan Bajo las Estrellas Aéreo (Salida 16 de abril)",
+    "waLabel": rellenar("San Juan Bajo las Estrellas Aéreo (Salida {{san-juan-bajo-las-estrellas-aereo.f1}})"),
     "shareText": "¡Mirá este viaje San Juan Bajo las Estrellas Aéreo con CheTour Viajes!",
     "shareTitle": "San Juan Bajo las Estrellas Aéreo — CheTour Viajes",
     "photos": [
@@ -417,11 +417,11 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-bus': {
     "slug": "talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-bus",
     "title": "Talampaya con Luna Llena, Laguna Brava y Valle de la Luna — Bus, 6 días | CheTour Viajes",
-    "description": "Talampaya con Luna Llena, Laguna Brava y Valle de la Luna: viaje grupal en bus cama 5★ de 6 días, salida 29 de abril. Valle de la Luna, el Cañón de Talampaya bajo la luna llena y Laguna Brava en la cordillera de los Andes. Todo incluido con pensión completa. $1.625.000 por persona en base doble.",
-    "price": 1625000,
+    "description": rellenar("Talampaya con Luna Llena, Laguna Brava y Valle de la Luna: viaje grupal en bus cama 5★ de 6 días, salida {{talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-bus.f1}}. Valle de la Luna, el Cañón de Talampaya bajo la luna llena y Laguna Brava en la cordillera de los Andes. Todo incluido con pensión completa. ${{talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-bus.precio}} por persona en base doble."),
+    "price": precioDe('talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-bus'),
     "currencyPrefix": "$",
     "initialQty": 2,
-    "waLabel": "Talampaya con Luna Llena, Laguna Brava y Valle de la Luna (Salida 29 de abril)",
+    "waLabel": rellenar("Talampaya con Luna Llena, Laguna Brava y Valle de la Luna (Salida {{talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-bus.f1}})"),
     "shareText": "¡Mirá este viaje a Talampaya con Luna Llena, Laguna Brava y Valle de la Luna, con CheTour Viajes!",
     "shareTitle": "Talampaya con Luna Llena, Laguna Brava y Valle de la Luna — CheTour Viajes",
     "photos": [
@@ -442,11 +442,11 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-aereo': {
     "slug": "talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-aereo",
     "title": "Talampaya con Luna Llena, Laguna Brava y Valle de la Luna Aéreo — 5 días | CheTour Viajes",
-    "description": "Talampaya con Luna Llena, Laguna Brava y Valle de la Luna Aéreo: viaje grupal con conectividad aérea de 5 días, salida 29 de abril. Valle de la Luna, el Cañón de Talampaya bajo la luna llena y Laguna Brava en la cordillera de los Andes. Pensión completa incluida. $1.625.000 por persona en base doble + aéreos.",
-    "price": 1625000,
+    "description": rellenar("Talampaya con Luna Llena, Laguna Brava y Valle de la Luna Aéreo: viaje grupal con conectividad aérea de 5 días, salida {{talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-aereo.f1}}. Valle de la Luna, el Cañón de Talampaya bajo la luna llena y Laguna Brava en la cordillera de los Andes. Pensión completa incluida. ${{talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-aereo.precio}} por persona en base doble + aéreos."),
+    "price": precioDe('talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-aereo'),
     "currencyPrefix": "$",
     "initialQty": 2,
-    "waLabel": "Talampaya con Luna Llena, Laguna Brava y Valle de la Luna Aéreo (Salida 29 de abril)",
+    "waLabel": rellenar("Talampaya con Luna Llena, Laguna Brava y Valle de la Luna Aéreo (Salida {{talampaya-con-luna-llena-laguna-brava-y-valle-de-la-luna-aereo.f1}})"),
     "shareText": "¡Mirá este viaje a Talampaya con Luna Llena, Laguna Brava y Valle de la Luna Aéreo, con CheTour Viajes!",
     "shareTitle": "Talampaya con Luna Llena, Laguna Brava y Valle de la Luna Aéreo — CheTour Viajes",
     "photos": [
@@ -467,8 +467,8 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'ushuaia-y-calafate': {
     "slug": "ushuaia-y-calafate",
     "title": "Ushuaia y Calafate — Aéreo desde Córdoba, 7 u 8 días | CheTour Viajes",
-    "description": "Ushuaia y Calafate: salida aérea desde Córdoba de 7 u 8 días, con fechas de enero a marzo. Vuelo con Aerolíneas Argentinas, alojamiento con desayuno, traslados in/out y excursiones al Parque Nacional Tierra del Fuego y al Parque Nacional Los Glaciares (sin entradas). Desde $1.375.000 por persona en base doble.",
-    "price": 1375000,
+    "description": rellenar("Ushuaia y Calafate: salida aérea desde Córdoba de 7 u 8 días, con fechas de enero a marzo. Vuelo con Aerolíneas Argentinas, alojamiento con desayuno, traslados in/out y excursiones al Parque Nacional Tierra del Fuego y al Parque Nacional Los Glaciares (sin entradas). Desde ${{ushuaia-y-calafate.precio}} por persona en base doble."),
+    "price": precioDe('ushuaia-y-calafate'),
     "currencyPrefix": "$",
     "initialQty": 2,
     "waLabel": "Ushuaia y Calafate",
@@ -492,11 +492,11 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'peru-aereo': {
     "slug": "peru-aereo",
     "title": "Perú — Cusco, Valle Sagrado y Machu Picchu | CheTour Viajes",
-    "description": "Perú: 8 días / 7 noches con conectividad aérea, salida 13 de abril. Lima, Cusco, el Valle Sagrado de los Incas y Machu Picchu, con alojamiento, desayuno y media pensión según programa, traslados en destino, excursiones, asistencia médica y coordinación permanente. USD 1.391 por persona en base doble.",
-    "price": 1391,
+    "description": rellenar("Perú: 8 días / 7 noches con conectividad aérea, salida {{peru-aereo.f1}}. Lima, Cusco, el Valle Sagrado de los Incas y Machu Picchu, con alojamiento, desayuno y media pensión según programa, traslados en destino, excursiones, asistencia médica y coordinación permanente. USD {{peru-aereo.precio}} por persona en base doble."),
+    "price": precioDe('peru-aereo'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
-    "waLabel": "Perú (Salida 13 de abril)",
+    "waLabel": rellenar("Perú (Salida {{peru-aereo.f1}})"),
     "shareText": "¡Mirá este viaje a Perú con CheTour Viajes!",
     "shareTitle": "Perú — CheTour Viajes",
     "photos": [
@@ -525,8 +525,8 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'peru-y-bolivia-bus': {
     "slug": "peru-y-bolivia-bus",
     "title": "Perú y Bolivia — Bus cama, 17 días | CheTour Viajes",
-    "description": "Perú y Bolivia: circuito de 17 días en bus cama por el norte argentino, Bolivia y Perú, con 6 salidas entre abril y noviembre. Alojamiento, media pensión, excursiones (Purmamarca, Arequipa, el Lago Titicaca y Cusco con sus 4 Ruinas), asistencia al viajero y coordinación permanente. USD 1.699 por persona en base doble.",
-    "price": 1699,
+    "description": rellenar("Perú y Bolivia: circuito de 17 días en bus cama por el norte argentino, Bolivia y Perú, con 6 salidas entre abril y noviembre. Alojamiento, media pensión, excursiones (Purmamarca, Arequipa, el Lago Titicaca y Cusco con sus 4 Ruinas), asistencia al viajero y coordinación permanente. USD {{peru-y-bolivia-bus.precio}} por persona en base doble."),
+    "price": precioDe('peru-y-bolivia-bus'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
     "waLabel": "Perú y Bolivia",
@@ -554,8 +554,8 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'quatro-ilhas': {
     "slug": "quatro-ilhas",
     "title": "Quatro Ilhas — Bombinhas en Bus, 10 días | CheTour Viajes",
-    "description": "Quatro Ilhas: 10 días y 7 noches en la zona de Quatro Ilhas, Bombinhas, con salidas todo el año. Bus mix última generación (semicama o cama), traslados in/out, desayuno, coordinador en viaje y asistencia al viajero. USD 299 por persona en base doble.",
-    "price": 299,
+    "description": rellenar("Quatro Ilhas: 10 días y 7 noches en la zona de Quatro Ilhas, Bombinhas, con salidas todo el año. Bus mix última generación (semicama o cama), traslados in/out, desayuno, coordinador en viaje y asistencia al viajero. USD {{quatro-ilhas.precio}} por persona en base doble."),
+    "price": precioDe('quatro-ilhas'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
     "waLabel": "Quatro Ilhas",
@@ -608,8 +608,8 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'ingleses-aereo': {
     "slug": "ingleses-aereo",
     "title": "Ingleses Aéreo, 8 días | CheTour Viajes",
-    "description": "Ingleses Aéreo: 8 días y 7 noches en Ingleses, una de las playas más extensas del norte de Florianópolis. Aéreo desde Córdoba, traslados in/out, desayuno, carry 12Kg, coordinador en viaje y asistencia al viajero. Salidas todo el año: enero USD 1.575, febrero USD 1.470, marzo USD 1.315, por persona en base doble.",
-    "price": 1315,
+    "description": rellenar("Ingleses Aéreo: 8 días y 7 noches en Ingleses, una de las playas más extensas del norte de Florianópolis. Aéreo desde Córdoba, traslados in/out, desayuno, carry 12Kg, coordinador en viaje y asistencia al viajero. Salidas todo el año: enero USD 1.575, febrero USD 1.470, marzo USD {{ingleses-aereo.precio}}, por persona en base doble."),
+    "price": precioDe('ingleses-aereo'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
     "waLabel": "Ingleses Aéreo",
@@ -633,8 +633,8 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'bombinhas-aereo': {
     "slug": "bombinhas-aereo",
     "title": "Bombinhas Aéreo, 8 días | CheTour Viajes",
-    "description": "Bombinhas Aéreo: 8 días y 7 noches en Bombinhas, Santa Catarina, con aguas cristalinas ideales para el buceo. Aéreo desde Córdoba, traslados in/out, desayuno, carry 12Kg, coordinador en viaje y asistencia al viajero. Salidas todo el año: enero USD 1.420, febrero USD 1.240, marzo USD 1.045, por persona en base doble.",
-    "price": 1045,
+    "description": rellenar("Bombinhas Aéreo: 8 días y 7 noches en Bombinhas, Santa Catarina, con aguas cristalinas ideales para el buceo. Aéreo desde Córdoba, traslados in/out, desayuno, carry 12Kg, coordinador en viaje y asistencia al viajero. Salidas todo el año: enero USD 1.420, febrero USD 1.240, marzo USD {{bombinhas-aereo.precio}}, por persona en base doble."),
+    "price": precioDe('bombinhas-aereo'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
     "waLabel": "Bombinhas Aéreo",
@@ -658,8 +658,8 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'bombinhas-bus': {
     "slug": "bombinhas-bus",
     "title": "Bombinhas en Bus, 10 días | CheTour Viajes",
-    "description": "Bombinhas: 10 días y 7 noches en Bombinhas, Santa Catarina, con aguas cristalinas ideales para el buceo. Bus mix última generación (semicama o cama), traslados in/out, desayuno, coordinador en viaje y asistencia al viajero. 4 fechas fijas en abril. USD 749 por persona en base doble.",
-    "price": 749,
+    "description": rellenar("Bombinhas: 10 días y 7 noches en Bombinhas, Santa Catarina, con aguas cristalinas ideales para el buceo. Bus mix última generación (semicama o cama), traslados in/out, desayuno, coordinador en viaje y asistencia al viajero. 4 fechas fijas en abril. USD {{bombinhas-bus.precio}} por persona en base doble."),
+    "price": precioDe('bombinhas-bus'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
     "waLabel": "Bombinhas",
@@ -683,8 +683,8 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'bombas-bus': {
     "slug": "bombas-bus",
     "title": "Bombas — Bombinhas en Bus, 10 días | CheTour Viajes",
-    "description": "Bombas: 10 días y 7 noches en la Praia de Bombas, junto a Bombinhas, con salidas todo el año. Bus mix última generación (semicama o cama), traslados in/out, desayuno, coordinador en viaje y asistencia al viajero. USD 699 por persona en base doble.",
-    "price": 699,
+    "description": rellenar("Bombas: 10 días y 7 noches en la Praia de Bombas, junto a Bombinhas, con salidas todo el año. Bus mix última generación (semicama o cama), traslados in/out, desayuno, coordinador en viaje y asistencia al viajero. USD {{bombas-bus.precio}} por persona en base doble."),
+    "price": precioDe('bombas-bus'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
     "waLabel": "Bombas",
@@ -737,8 +737,8 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'canasvieiras-bus': {
     "slug": "canasvieiras-bus",
     "title": "Canasvieiras en Bus — Florianópolis, 10 días | CheTour Viajes",
-    "description": "Canasvieiras en Bus: 10 días y 7 noches en Canasvieiras, Florianópolis, con salidas de diciembre de 2026 a abril de 2027. Bus semicama o cama, alojamiento en el Hotel Canasvieiras Internacional, desayuno y cena, coordinador en viaje y Assist Card. Desde USD 549 por persona en base doble.",
-    "price": 549,
+    "description": rellenar("Canasvieiras en Bus: 10 días y 7 noches en Canasvieiras, Florianópolis, con salidas de diciembre de 2026 a abril de 2027. Bus semicama o cama, alojamiento en el Hotel Canasvieiras Internacional, desayuno y cena, coordinador en viaje y Assist Card. Desde USD {{canasvieiras-bus.precio}} por persona en base doble."),
+    "price": precioDe('canasvieiras-bus'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
     "waLabel": "Canasvieiras en Bus",
@@ -762,8 +762,8 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'cataratas-del-iguazu-bus': {
     "slug": "cataratas-del-iguazu-bus",
     "title": "Cataratas del Iguazú en Bus — San Ignacio y Wanda, 7 días | CheTour Viajes",
-    "description": "Cataratas del Iguazú en Bus: 7 días y 4 noches por Misiones, con 17 fechas entre marzo y junio. Bus mix, alojamiento con media pensión, excursiones a las Ruinas de San Ignacio, las Minas de Wanda y ambos lados de las Cataratas, asistencia médica y coordinación permanente. $399.900 por persona en base doble.",
-    "price": 399900,
+    "description": rellenar("Cataratas del Iguazú en Bus: 7 días y 4 noches por Misiones, con 17 fechas entre marzo y junio. Bus mix, alojamiento con media pensión, excursiones a las Ruinas de San Ignacio, las Minas de Wanda y ambos lados de las Cataratas, asistencia médica y coordinación permanente. ${{cataratas-del-iguazu-bus.precio}} por persona en base doble."),
+    "price": precioDe('cataratas-del-iguazu-bus'),
     "currencyPrefix": "$",
     "initialQty": 2,
     "waLabel": "Cataratas del Iguazú en Bus",
@@ -787,11 +787,11 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'nueva-york-y-miami': {
     "slug": "nueva-york-y-miami",
     "title": "Nueva York y Miami — 12 días de ciudad y playa | CheTour Viajes",
-    "description": "Nueva York y Miami: 12 días, salida 21 de julio, con conectividad aérea. City tour por el Bajo y Alto Manhattan, Harlem, el Bronx, Queens y Brooklyn, y en Miami city tour, navegación por la Bahía de Biscayne y tiempo libre para playa y shopping. Aéreos, alojamiento y media pensión con una bebida. USD 4.988 por persona en base doble.",
-    "price": 4988,
+    "description": rellenar("Nueva York y Miami: 12 días, salida {{nueva-york-y-miami.f1}}, con conectividad aérea. City tour por el Bajo y Alto Manhattan, Harlem, el Bronx, Queens y Brooklyn, y en Miami city tour, navegación por la Bahía de Biscayne y tiempo libre para playa y shopping. Aéreos, alojamiento y media pensión con una bebida. USD {{nueva-york-y-miami.precio}} por persona en base doble."),
+    "price": precioDe('nueva-york-y-miami'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
-    "waLabel": "Nueva York y Miami (Salida 21 de julio)",
+    "waLabel": rellenar("Nueva York y Miami (Salida {{nueva-york-y-miami.f1}})"),
     "shareText": "¡Mirá este viaje a Nueva York y Miami con CheTour Viajes!",
     "shareTitle": "Nueva York y Miami — CheTour Viajes",
     "photos": [
@@ -861,11 +861,11 @@ export const packageStaticPages: Record<string, PackageStaticEntry> = {
   'rio-de-janeiro': {
     "slug": "rio-de-janeiro",
     "title": "Río de Janeiro — Copacabana desde Córdoba | CheTour Viajes",
-    "description": "Río de Janeiro: 8 días / 7 noches, salida 29 de marzo, con vuelo desde Córdoba (Aerolíneas Argentinas). Alojamiento con desayuno en el Océano Copacabana Hotel, equipaje de mano, traslados in/out y asistencia médica Master Plus con cobertura hasta 40K. USD 1.326 por persona en base doble.",
-    "price": 1326,
+    "description": rellenar("Río de Janeiro: 8 días / 7 noches, salida {{rio-de-janeiro.f1}}, con vuelo desde Córdoba (Aerolíneas Argentinas). Alojamiento con desayuno en el Océano Copacabana Hotel, equipaje de mano, traslados in/out y asistencia médica Master Plus con cobertura hasta 40K. USD {{rio-de-janeiro.precio}} por persona en base doble."),
+    "price": precioDe('rio-de-janeiro'),
     "currencyPrefix": "USD ",
     "initialQty": 2,
-    "waLabel": "Río de Janeiro (Salida 29 de marzo)",
+    "waLabel": rellenar("Río de Janeiro (Salida {{rio-de-janeiro.f1}})"),
     "shareText": "¡Mirá esta escapada a Río de Janeiro con CheTour Viajes!",
     "shareTitle": "Río de Janeiro — CheTour Viajes",
     "photos": [

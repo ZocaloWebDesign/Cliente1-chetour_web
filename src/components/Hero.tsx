@@ -1,3 +1,4 @@
+import { estaOculto } from '@/content/paquetes'
 import {
   useCallback,
   useEffect,
@@ -51,7 +52,7 @@ type DestinationSlide = {
   previewCaption: string
 }
 
-const destinationSlides: DestinationSlide[] = [
+const todosLosDestinos: DestinationSlide[] = [
   {
     key: 'camboriu',
     label: 'Camboriú',
@@ -109,6 +110,11 @@ const destinationSlides: DestinationSlide[] = [
     previewCaption: 'Ilha de Santa Catarina',
   },
 ]
+
+// si el paquete se ocultó desde el editor, el botón lleva al listado
+const destinationSlides = todosLosDestinos.map((s) =>
+  estaOculto(s.ctaHref.split('/').pop()!) ? { ...s, ctaHref: '/paquetes' } : s,
+)
 
 // Slide de cierre: grilla de 4 continentes + CTA centrado (como .cs-multi).
 const multiPanels = [
