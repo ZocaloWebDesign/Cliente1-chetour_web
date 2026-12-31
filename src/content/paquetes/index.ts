@@ -2,6 +2,7 @@
 // catalogo.json. De acá salen tarjetas, fichas, calculadora y SEO.
 import barilocheAereo from './bariloche-aereo.json'
 import catalogo from './catalogo.json'
+import nuevos from './nuevos.json'
 
 type Salida = { dia: number; mes: number; precio: number }
 
@@ -172,3 +173,34 @@ export function rellenar(html: string) {
       return v
     })
 }
+
+/** Paquetes creados desde el editor. No tienen ficha propia: usan la genérica. */
+export type PaqueteNuevo = {
+  slug: string
+  nombre: string
+  destino: string
+  categoria: 'Sur de Brasil' | 'Internacionales' | 'Nacionales'
+  modalidad: string
+  duracion: string
+  salida: string
+  moneda: string
+  precio: number
+  foto: string
+  incluye: string[]
+  descripcion: string
+}
+
+export const paquetesNuevos = (nuevos as PaqueteNuevo[]).map((p) => ({
+  slug: p.slug,
+  name: p.nombre,
+  destination: p.destino,
+  category: p.categoria,
+  duration: p.duracion,
+  departure: p.salida,
+  mode: p.modalidad,
+  includes: p.incluye,
+  price: p.precio ? `${p.moneda === '$' ? '$' : 'USD '}${numero(p.precio)}` : 'Consultar',
+  image: p.foto,
+  link: `/paquetes/${p.slug}`,
+  spotlight: p.descripcion || undefined,
+}))

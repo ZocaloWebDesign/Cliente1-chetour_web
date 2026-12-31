@@ -2,7 +2,7 @@
 // (ZVB_RELEASE_URL), reemplaza los precios y fechas del repo por esos.
 // Sin la variable no hace nada. Si el contenido no es válido, el build FALLA a
 // propósito: Vercel conserva el deploy anterior.
-import { readFileSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 
 const url = process.env.ZVB_RELEASE_URL
@@ -70,6 +70,47 @@ for (const { id, oculta, props } of secciones) {
   actualizados++
 }
 
+// ---- Paquetes creados en el editor
+const linea = (t, max) => typeof t === 'string' && t.trim() !== '' && t.length <= max && !/[<>{}]/.test(t)
+// las fotos solo se aceptan del mismo proyecto que publica el contenido
+const MEDIOS = new URL('/storage/v1/object/public/medios/', url).href
+const carpeta = fileURLToPath(new URL('../public/paquetes/img/nuevos/', import.meta.url))
+rmSync(carpeta, { recursive: true, force: true })
+const usados = new Set(['bariloche-aereo', ...Object.keys(catalogo)])
+const nuevos = []
+for (const { tipo, oculta, props: p } of secciones) {
+  if (tipo !== 'nuevo' || oculta) continue
+  const donde = `paquete nuevo "${p.nombre}"`
+  for (const clave of ['nombre', 'destino', 'modalidad', 'duracion', 'salida']) exigir(linea(p[clave], 60), `${donde}: ${clave}`)
+  exigir(['Nacionales', 'Internacionales', 'Sur de Brasil'].includes(p.categoria), `${donde}: categoría`)
+  exigir(['$', 'USD'].includes(p.moneda) && entero(p.precio, 0, 100_000_000), `${donde}: precio`)
+  exigir(Array.isArray(p.incluye) && p.incluye.length >= 1 && p.incluye.length <= 12 && p.incluye.every((t) => linea(t, 80)), `${donde}: qué incluye`)
+  exigir(!p.descripcion || linea(p.descripcion, 400), `${donde}: destacado`)
+
+  const base = p.nombre.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'paquete'
+  let slug = base
+  for (let n = 2; usados.has(slug); n++) slug = `${base}-${n}`
+  usados.add(slug)
+
+  const origen = new URL(String(p.foto?.src ?? ''), url).href
+  exigir(origen.startsWith(MEDIOS), `${donde}: la foto tiene que ser una subida desde el editor`)
+  const imagen = await fetch(origen)
+  const tipoImagen = imagen.headers.get('content-type')
+  exigir(imagen.ok && ['image/webp', 'image/jpeg'].includes(tipoImagen), `${donde}: no se pudo bajar la foto (${imagen.status})`)
+  const bytes = Buffer.from(await imagen.arrayBuffer())
+  exigir(bytes.length <= 5_242_880, `${donde}: la foto es demasiado pesada`)
+  const archivo = `${slug}.${tipoImagen === 'image/webp' ? 'webp' : 'jpg'}`
+  mkdirSync(carpeta, { recursive: true })
+  writeFileSync(carpeta + archivo, bytes)
+
+  nuevos.push({
+    slug, nombre: p.nombre, destino: p.destino, categoria: p.categoria, modalidad: p.modalidad,
+    duracion: p.duracion, salida: p.salida, moneda: p.moneda, precio: p.precio,
+    foto: `/paquetes/img/nuevos/${archivo}`, incluye: p.incluye, descripcion: p.descripcion || '',
+  })
+}
+
+guardar('nuevos.json', nuevos)
 guardar('bariloche-aereo.json', paquete)
 guardar('catalogo.json', catalogo)
-console.log(`[contenido] ${actualizados + 1} paquetes actualizados desde el release ${release.version ?? '?'}`)
+console.log(`[contenido] ${actualizados + 1} paquetes actualizados y ${nuevos.length} nuevos, desde el release ${release.version ?? '?'}`)

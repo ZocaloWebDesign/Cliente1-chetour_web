@@ -1,4 +1,4 @@
-import { bariloche, estaOculto, precioTexto, rellenar, salidasDe } from '@/content/paquetes'
+import { bariloche, estaOculto, paquetesNuevos, precioTexto, rellenar, salidasDe } from '@/content/paquetes'
 import canasvieirasAereo from '@/assets/packages/canasvieiras-aereo.webp'
 import camboriuSkylineHero from '@/assets/destinations/camboriu-skyline.webp'
 import barilocheLago from '@/assets/destinations/bariloche-lago.webp'
@@ -542,7 +542,7 @@ const catalogoCompleto: TravelPackage[] = [
 ]
 
 /* los ocultos desde el editor no aparecen en ningún listado */
-export const packages = catalogoCompleto.filter((p) => !estaOculto(p.slug))
+export const packages: TravelPackage[] = [...catalogoCompleto.filter((p) => !estaOculto(p.slug)), ...paquetesNuevos]
 
 export const siteInfo = {
   name: 'CheTour Viajes',

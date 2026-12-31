@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# fotos que baja el build desde el editor
+public/paquetes/img/nuevos/
